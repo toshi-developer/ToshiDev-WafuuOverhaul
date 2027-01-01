@@ -12,7 +12,7 @@
             <property name="Tags" value="food,raw"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFish"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="50"/>
@@ -91,30 +91,35 @@
         <!-- ==================== 調味料・基本素材（既存） ==================== -->
 
         <item name="foodMirin">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTokkuri"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodMirin_desc"/>
             <property name="CustomIcon" value="foodMirin"/>
         </item>
         <item name="foodSake">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTokkuri"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodSake_desc"/>
             <property name="CustomIcon" value="foodSake"/>
         </item>
         <item name="foodSoySauce">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTokkuri"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodSoySauce_desc"/>
             <property name="CustomIcon" value="foodSoySauce"/>
         </item>
         <item name="foodSalt">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldFukuro"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodSalt_desc"/>
             <property name="CustomIcon" value="foodSalt"/>
         </item>
         <item name="foodSaltBundle">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldFukuro"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="ItemTypeIcon" value="bundle"/>
             <property name="EconomicValue" value="100"/>
@@ -129,12 +134,14 @@
             </property>
         </item>
         <item name="foodSuger">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldFukuro"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodSuger_desc"/>
             <property name="CustomIcon" value="foodSuger"/>
         </item>
         <item name="foodSugerBundle">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldFukuro"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="ItemTypeIcon" value="bundle"/>
             <property name="EconomicValue" value="100"/>
@@ -149,30 +156,35 @@
             </property>
         </item>
         <item name="foodOil">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTokkuri"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodOil_desc"/>
             <property name="CustomIcon" value="foodOil"/>
         </item>
         <item name="foodVinegar">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTokkuri"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodVinegar_desc"/>
             <property name="CustomIcon" value="foodVinegar"/>
         </item>
         <item name="foodOnion">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldZaru"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodOnion_desc"/>
             <property name="CustomIcon" value="foodOnion"/>
         </item>
         <item name="foodGreenOnion">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldZaru"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodGreenOnion_desc"/>
             <property name="CustomIcon" value="foodGreenOnion"/>
         </item>
         <item name="foodRice">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldDonburi"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodRice_desc"/>
@@ -183,42 +195,49 @@
         <!-- ==================== 調味料・基本素材（新規） ==================== -->
 
         <item name="foodMiso">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="20"/>
             <property name="DescriptionKey" value="foodMiso_desc"/>
             <property name="CustomIcon" value="foodMiso"/>
         </item>
         <item name="foodDashi">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTokkuri"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="20"/>
             <property name="DescriptionKey" value="foodDashi_desc"/>
             <property name="CustomIcon" value="foodDashi"/>
         </item>
         <item name="foodFlour">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldFukuro"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodFlour_desc"/>
             <property name="CustomIcon" value="foodFlour"/>
         </item>
         <item name="foodPanko">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldFukuro"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodPanko_desc"/>
             <property name="CustomIcon" value="foodPanko"/>
         </item>
         <item name="foodKoji">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldFukuro"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="20"/>
             <property name="DescriptionKey" value="foodKoji_desc"/>
             <property name="CustomIcon" value="foodKoji"/>
         </item>
         <item name="foodAnko">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="20"/>
             <property name="DescriptionKey" value="foodAnko_desc"/>
             <property name="CustomIcon" value="foodAnko"/>
         </item>
         <item name="foodTofu">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="Stacknumber" value="50"/>
             <property name="EconomicValue" value="20"/>
@@ -226,6 +245,7 @@
             <property name="CustomIcon" value="foodTofu"/>
         </item>
         <item name="foodTeaLeaf">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldFukuro"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodTeaLeaf_desc"/>
@@ -236,30 +256,35 @@
         <!-- ==================== 農作物（新規） ==================== -->
 
         <item name="cropSoybean">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldFukuro"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="cropSoybean_desc"/>
             <property name="CustomIcon" value="cropSoybean"/>
         </item>
         <item name="cropDaikon">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldZaru"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="cropDaikon_desc"/>
             <property name="CustomIcon" value="cropDaikon"/>
         </item>
         <item name="cropHakusai">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldZaru"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="cropHakusai_desc"/>
             <property name="CustomIcon" value="cropHakusai"/>
         </item>
         <item name="cropShiitake">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldZaru"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="cropShiitake_desc"/>
             <property name="CustomIcon" value="cropShiitake"/>
         </item>
         <item name="cropWasabi">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldZaru"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="Stacknumber" value="50"/>
             <property name="EconomicValue" value="50"/>
@@ -271,6 +296,7 @@
         <!-- ==================== 主食 (T1) ==================== -->
 
         <item name="foodSteamedRice">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldDonburi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="50"/>
             <property name="DescriptionKey" value="foodSteamedRice_desc"/>
@@ -281,6 +307,7 @@
             </effect_group>
         </item>
         <item name="foodOnigiriUme">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTakekawa"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="60"/>
             <property name="DescriptionKey" value="foodOnigiriUme_desc"/>
@@ -292,6 +319,7 @@
             </effect_group>
         </item>
         <item name="foodOnigiriSake">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTakekawa"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="60"/>
             <property name="DescriptionKey" value="foodOnigiriSake_desc"/>
@@ -302,6 +330,7 @@
             </effect_group>
         </item>
         <item name="foodOnigiriKonbu">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTakekawa"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="60"/>
             <property name="DescriptionKey" value="foodOnigiriKonbu_desc"/>
@@ -313,6 +342,7 @@
             </effect_group>
         </item>
         <item name="foodMochi">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTakekawa"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="70"/>
             <property name="DescriptionKey" value="foodMochi_desc"/>
@@ -328,6 +358,7 @@
         <!-- ==================== 汁物 (T1-T2) ==================== -->
 
         <item name="foodMisoSoup">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldWan"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="80"/>
             <property name="DescriptionKey" value="foodMisoSoup_desc"/>
@@ -340,6 +371,7 @@
             </effect_group>
         </item>
         <item name="foodTonjiru">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldWan"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="120"/>
             <property name="DescriptionKey" value="foodTonjiru_desc"/>
@@ -352,6 +384,7 @@
             </effect_group>
         </item>
         <item name="foodSumashijiru">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldWan"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="60"/>
             <property name="DescriptionKey" value="foodSumashijiru_desc"/>
@@ -363,6 +396,7 @@
             </effect_group>
         </item>
         <item name="foodKenchinjiru">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldWan"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="100"/>
             <property name="DescriptionKey" value="foodKenchinjiru_desc"/>
@@ -379,6 +413,7 @@
         <!-- ==================== 焼き物 (T1-T2) ==================== -->
 
         <item name="foodGrilledSalmon">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFish"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="80"/>
             <property name="DescriptionKey" value="foodGrilledSalmon_desc"/>
@@ -389,6 +424,7 @@
             </effect_group>
         </item>
         <item name="foodYakitori">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFried"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="80"/>
             <property name="DescriptionKey" value="foodYakitori_desc"/>
@@ -400,6 +436,7 @@
             </effect_group>
         </item>
         <item name="foodGrilledSanma">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFish"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="80"/>
             <property name="DescriptionKey" value="foodGrilledSanma_desc"/>
@@ -411,6 +448,7 @@
             </effect_group>
         </item>
         <item name="foodTeriyaki">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFried"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="120"/>
             <property name="DescriptionKey" value="foodTeriyaki_desc"/>
@@ -426,6 +464,7 @@
         <!-- ==================== 煮物 (T2) ==================== -->
 
         <item name="foodNikujaga">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="150"/>
             <property name="DescriptionKey" value="foodNikujaga_desc"/>
@@ -438,6 +477,7 @@
             </effect_group>
         </item>
         <item name="foodOden">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldWan"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="150"/>
             <property name="DescriptionKey" value="foodOden_desc"/>
@@ -451,6 +491,7 @@
             </effect_group>
         </item>
         <item name="foodChikuzenni">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="150"/>
             <property name="DescriptionKey" value="foodChikuzenni_desc"/>
@@ -464,6 +505,7 @@
             </effect_group>
         </item>
         <item name="foodNikabocha">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="100"/>
             <property name="DescriptionKey" value="foodNikabocha_desc"/>
@@ -480,6 +522,7 @@
         <!-- ==================== 揚げ物 (T2-T3) ==================== -->
 
         <item name="foodTempura">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFried"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="200"/>
             <property name="DescriptionKey" value="foodTempura_desc"/>
@@ -491,6 +534,7 @@
             </effect_group>
         </item>
         <item name="foodKaraage">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFried"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="180"/>
             <property name="DescriptionKey" value="foodKaraage_desc"/>
@@ -503,6 +547,7 @@
             </effect_group>
         </item>
         <item name="foodTonkatsu">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFried"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="200"/>
             <property name="DescriptionKey" value="foodTonkatsu_desc"/>
@@ -514,6 +559,7 @@
             </effect_group>
         </item>
         <item name="foodCroquette">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFried"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="180"/>
             <property name="DescriptionKey" value="foodCroquette_desc"/>
@@ -529,6 +575,7 @@
         <!-- ==================== 丼もの (T3) ==================== -->
 
         <item name="foodKatsudon">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldDonburi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="400"/>
             <property name="DescriptionKey" value="foodKatsudon_desc"/>
@@ -541,6 +588,7 @@
             </effect_group>
         </item>
         <item name="foodOyakodon">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldDonburi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="350"/>
             <property name="DescriptionKey" value="foodOyakodon_desc"/>
@@ -553,6 +601,7 @@
             </effect_group>
         </item>
         <item name="foodGyudon">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldDonburi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="350"/>
             <property name="DescriptionKey" value="foodGyudon_desc"/>
@@ -565,6 +614,7 @@
             </effect_group>
         </item>
         <item name="foodTendon">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldDonburi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="350"/>
             <property name="DescriptionKey" value="foodTendon_desc"/>
@@ -577,6 +627,7 @@
             </effect_group>
         </item>
         <item name="foodKaisendon">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldDonburi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="400"/>
             <property name="DescriptionKey" value="foodKaisendon_desc"/>
@@ -593,6 +644,7 @@
         <!-- ==================== 麺類 (T2-T3) ==================== -->
 
         <item name="foodUdon">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldWan"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="150"/>
             <property name="DescriptionKey" value="foodUdon_desc"/>
@@ -605,6 +657,7 @@
             </effect_group>
         </item>
         <item name="foodSoba">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldWan"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="150"/>
             <property name="DescriptionKey" value="foodSoba_desc"/>
@@ -617,6 +670,7 @@
             </effect_group>
         </item>
         <item name="foodRamen">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldWan"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="250"/>
             <property name="DescriptionKey" value="foodRamen_desc"/>
@@ -629,6 +683,7 @@
             </effect_group>
         </item>
         <item name="foodSomen">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldWan"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="100"/>
             <property name="DescriptionKey" value="foodSomen_desc"/>
@@ -645,6 +700,7 @@
         <!-- ==================== 保存食 ==================== -->
 
         <item name="foodUmeboshi">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="Stacknumber" value="50"/>
             <property name="EconomicValue" value="30"/>
@@ -657,6 +713,7 @@
             </effect_group>
         </item>
         <item name="foodTakuan">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="Stacknumber" value="50"/>
             <property name="EconomicValue" value="30"/>
@@ -668,6 +725,7 @@
             </effect_group>
         </item>
         <item name="foodHakusaiTsukemono">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="Stacknumber" value="50"/>
             <property name="EconomicValue" value="30"/>
@@ -680,6 +738,7 @@
             </effect_group>
         </item>
         <item name="foodHimono">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFish"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="Stacknumber" value="25"/>
             <property name="EconomicValue" value="60"/>
@@ -691,6 +750,7 @@
             </effect_group>
         </item>
         <item name="foodTsukudani">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="Stacknumber" value="250"/>
             <property name="EconomicValue" value="40"/>
@@ -706,6 +766,7 @@
         <!-- ==================== 飲料 ==================== -->
 
         <item name="drinkGreenTea">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldYunomi"/>
             <property name="Extends" value="wafuuDrinkMaster"/>
             <property name="EconomicValue" value="40"/>
             <property name="DescriptionKey" value="drinkGreenTea_desc"/>
@@ -717,6 +778,7 @@
             </effect_group>
         </item>
         <item name="drinkMugicha">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldYunomi"/>
             <property name="Extends" value="wafuuDrinkMaster"/>
             <property name="EconomicValue" value="30"/>
             <property name="DescriptionKey" value="drinkMugicha_desc"/>
@@ -727,6 +789,7 @@
             </effect_group>
         </item>
         <item name="drinkAmazake">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldYunomi"/>
             <property name="Extends" value="wafuuDrinkMaster"/>
             <property name="EconomicValue" value="60"/>
             <property name="DescriptionKey" value="drinkAmazake_desc"/>
@@ -739,6 +802,7 @@
             </effect_group>
         </item>
         <item name="drinkNihonshu">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTokkuri"/>
             <property name="Extends" value="wafuuDrinkMaster"/>
             <property name="EconomicValue" value="80"/>
             <property name="DescriptionKey" value="drinkNihonshu_desc"/>
@@ -749,6 +813,7 @@
             </effect_group>
         </item>
         <item name="drinkShochu">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTokkuri"/>
             <property name="Extends" value="wafuuDrinkMaster"/>
             <property name="EconomicValue" value="100"/>
             <property name="DescriptionKey" value="drinkShochu_desc"/>
@@ -763,6 +828,7 @@
         <!-- ==================== 甘味 ==================== -->
 
         <item name="foodDaifuku">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTakekawa"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="80"/>
             <property name="DescriptionKey" value="foodDaifuku_desc"/>
@@ -773,6 +839,7 @@
             </effect_group>
         </item>
         <item name="foodMitarashiDango">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFried"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="60"/>
             <property name="DescriptionKey" value="foodMitarashiDango_desc"/>
@@ -784,6 +851,7 @@
             </effect_group>
         </item>
         <item name="foodYokan">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTakekawa"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="Stacknumber" value="25"/>
             <property name="EconomicValue" value="70"/>
@@ -795,6 +863,7 @@
             </effect_group>
         </item>
         <item name="foodSenbei">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTakekawa"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="Stacknumber" value="250"/>
             <property name="EconomicValue" value="30"/>
@@ -1939,7 +2008,7 @@
             <property name="Tags" value="resource,forge"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="singleMesh"/>
-            <property name="Meshfile" value="@:Other/Items/Resources/nuggetIronPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTamahagane"/>
             <property name="DropMeshfile" value="@:Other/Items/Resources/nuggetIronPrefab.prefab"/>
             <property name="Material" value="Miron"/>
             <property name="Stacknumber" value="500"/>
@@ -1957,7 +2026,7 @@
             <property name="Tags" value="resource,smithing"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="singleMesh"/>
-            <property name="Meshfile" value="@:Other/Items/Resources/nuggetIronPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKatanablade"/>
             <property name="DropMeshfile" value="@:Other/Items/Resources/nuggetIronPrefab.prefab"/>
             <property name="Material" value="Miron"/>
             <property name="Stacknumber" value="50"/>
@@ -1979,7 +2048,7 @@
             <property name="Tags" value="resource"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldYakuso"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="50"/>
@@ -1997,7 +2066,7 @@
             <property name="Tags" value="medical"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldYunomi"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="10"/>
@@ -2025,7 +2094,7 @@
             <property name="Tags" value="medical"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldGouki"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="10"/>
@@ -2055,7 +2124,7 @@
             <property name="Tags" value="medical"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldGouki"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="10"/>
@@ -2083,7 +2152,7 @@
             <property name="Tags" value="medical"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldOmamori"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="5"/>
@@ -2110,7 +2179,7 @@
             <property name="Tags" value="medical"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldGouki"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="15"/>
@@ -2141,7 +2210,7 @@
             <property name="Tags" value="resource"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTsuno"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="25"/>
@@ -2159,7 +2228,7 @@
             <property name="Tags" value="resource"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTama"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="25"/>
@@ -2177,7 +2246,7 @@
             <property name="Tags" value="resource"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKappazara"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="25"/>
@@ -2195,7 +2264,7 @@
             <property name="Tags" value="resource"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKegawa"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="25"/>
@@ -2344,7 +2413,7 @@
             <property name="Tags" value="medical"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldMakimono"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Mwood"/>
             <property name="Stacknumber" value="10"/>
