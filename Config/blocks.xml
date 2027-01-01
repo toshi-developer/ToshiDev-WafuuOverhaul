@@ -770,7 +770,7 @@
             <property name="DescriptionKey" value="wafuuBonsai_desc"/>
             <property name="CreativeMode" value="Player"/>
             <property name="Shape" value="ModelEntity"/>
-            <property name="Model" value="@:Entities/Plants/plantHousePottedPrefab.prefab"/>
+            <property name="Model" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuBonsai"/>
             <property name="Material" value="Mwood"/>
             <property name="MaxDamage" value="100"/>
             <property name="IsTerrainDecoration" value="true"/>
