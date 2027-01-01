@@ -200,7 +200,7 @@
             </property>
             <drop event="Harvest" name="resourceClayLump" count="3" tag="allHarvest"/>
             <drop event="Destroy" count="0"/>
-            <drop event="Fall" name="terrDestroyedStoneDebris" count="1" prob="0.5" stick_chance="1"/>
+            <drop event="Fall" name="terrDestroyedStone" count="1" prob="0.5" stick_chance="1"/>
         </block>
 
         <!-- 漆喰壁: 白い塗り壁 -->
@@ -223,7 +223,7 @@
             </property>
             <drop event="Harvest" name="resourceConcreteMix" count="3" tag="allHarvest"/>
             <drop event="Destroy" count="0"/>
-            <drop event="Fall" name="terrDestroyedStoneDebris" count="1" prob="0.5" stick_chance="1"/>
+            <drop event="Fall" name="terrDestroyedStone" count="1" prob="0.5" stick_chance="1"/>
         </block>
 
         <!-- 板壁: 木製の壁 -->
@@ -270,7 +270,7 @@
             </property>
             <drop event="Harvest" name="resourceCobblestones" count="3" tag="allHarvest"/>
             <drop event="Destroy" count="0"/>
-            <drop event="Fall" name="terrDestroyedStoneDebris" count="1" prob="0.5" stick_chance="1"/>
+            <drop event="Fall" name="terrDestroyedStone" count="1" prob="0.5" stick_chance="1"/>
         </block>
 
         <!-- なまこ壁: タイル風の特殊壁 -->
@@ -294,7 +294,7 @@
             </property>
             <drop event="Harvest" name="resourceCobblestones" count="2" tag="allHarvest"/>
             <drop event="Destroy" count="0"/>
-            <drop event="Fall" name="terrDestroyedStoneDebris" count="1" prob="0.5" stick_chance="1"/>
+            <drop event="Fall" name="terrDestroyedStone" count="1" prob="0.5" stick_chance="1"/>
         </block>
 
 
@@ -422,7 +422,14 @@
         <block name="wafuuShoji">
             <property name="DescriptionKey" value="wafuuShoji_desc"/>
             <property name="CreativeMode" value="Player"/>
-            <property name="Class" value="DoorSecure"/>
+            <property name="Class" value="CompositeTileEntity"/>
+            <property class="CompositeFeatures">
+                <property class="TEFeatureDoor">
+                    <property name="OpenSound" value="door_wood_roughcut_open"/>
+                    <property name="CloseSound" value="door_wood_roughcut_close"/>
+                </property>
+                <property class="TEFeatureLockable"/>
+            </property>
             <property name="Shape" value="ModelEntity"/>
             <property name="Model" value="@:Entities/Doors/oldWoodDoor/oldWoodDoorPrefab.prefab"/>
             <property name="Material" value="Mwood_regular"/>
@@ -437,8 +444,6 @@
             <property name="AllowAllRotations" value="true"/>
             <property name="StabilitySupport" value="false"/>
             <property name="CanPickup" value="true"/>
-            <property name="OpenSound" value="door_wood_roughcut_open"/>
-            <property name="CloseSound" value="door_wood_roughcut_close"/>
             <property name="SoundPickup" value="wood_movement"/>
             <property name="SoundPlace" value="wood_place"/>
             <property class="RepairItems">
@@ -609,7 +614,13 @@
         <block name="wafuuTansu">
             <property name="DescriptionKey" value="wafuuTansu_desc"/>
             <property name="CreativeMode" value="Player"/>
-            <property name="Class" value="SecureLoot"/>
+            <property name="Class" value="CompositeTileEntity"/>
+            <property class="CompositeFeatures">
+                <property class="TEFeatureStorage">
+                    <property name="LootList" value="playerSmallSafes"/>
+                </property>
+                <property class="TEFeatureLockable"/>
+            </property>
             <property name="Shape" value="ModelEntity"/>
             <property name="Model" value="@:Entities/LootContainers/storageChest_01Prefab.prefab"/>
             <property name="Material" value="Mwood"/>
@@ -624,9 +635,6 @@
             <property name="CanPickup" value="true"/>
             <property name="SoundPickup" value="wood_movement"/>
             <property name="SoundPlace" value="wood_place"/>
-            <property name="HasStorage" value="true"/>
-            <property name="LootList" value="playerSmallSafes"/>
-            <property name="AllowedItems" value="*"/>
             <drop event="Destroy" name="resourceWood" count="5"/>
         </block>
 
@@ -802,6 +810,8 @@
         <block name="wafuuTakeyariBarricade">
             <property name="DescriptionKey" value="wafuuTakeyariBarricade_desc"/>
             <property name="CreativeMode" value="Player"/>
+            <property name="Class" value="TrunkTip"/>
+            <property name="Damage" value="15"/>
             <property name="Shape" value="ModelEntity"/>
             <property name="Model" value="@:Entities/Traps/woodSpikesTrapPrefab.prefab"/>
             <property name="Material" value="Mwood"/>
@@ -816,20 +826,24 @@
             <property name="SoundPickup" value="wood_movement"/>
             <property name="SoundPlace" value="wood_place"/>
             <property name="SoundDestroy" value="wood_destroy"/>
-            <property name="DamageReceived.EntityToBlock" value="0.2"/>
-            <property name="CollidesWith" value="entityMovement,entityDead"/>
             <property class="RepairItems">
                 <property name="resourceWood" value="5"/>
             </property>
             <drop event="Destroy" name="resourceWood" count="3"/>
-            <property name="TrapDamage" value="15"/>
         </block>
 
         <!-- 城門: 高耐久ゲート -->
         <block name="wafuuCastleGate">
             <property name="DescriptionKey" value="wafuuCastleGate_desc"/>
             <property name="CreativeMode" value="Player"/>
-            <property name="Class" value="DoorSecure"/>
+            <property name="Class" value="CompositeTileEntity"/>
+            <property class="CompositeFeatures">
+                <property class="TEFeatureDoor">
+                    <property name="OpenSound" value="open_door_vault"/>
+                    <property name="CloseSound" value="close_door_vault"/>
+                </property>
+                <property class="TEFeatureLockable"/>
+            </property>
             <property name="Shape" value="ModelEntity"/>
             <property name="Model" value="@:Entities/Doors/vaultDoor/vaultDoorPrefab.prefab"/>
             <property name="Material" value="Msteel"/>
@@ -844,8 +858,6 @@
             <property name="AllowAllRotations" value="true"/>
             <property name="StabilitySupport" value="false"/>
             <property name="CanPickup" value="true"/>
-            <property name="OpenSound" value="open_door_vault"/>
-            <property name="CloseSound" value="close_door_vault"/>
             <property name="SoundPickup" value="metal_movement"/>
             <property name="SoundPlace" value="metal_place"/>
             <property class="RepairItems">

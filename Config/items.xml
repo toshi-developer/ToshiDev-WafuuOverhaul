@@ -897,7 +897,7 @@
                 <passive_effect name="ModSlots" operation="base_set" value="3,3,3,4,4,4" tier="1,2,3,4,5,6"/>
                 <passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
                 <!-- 出血付与: 15%の確率 -->
-                <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffCutBleeding" chance=".15"/>
+                <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryBleeding" chance=".15"/>
             </effect_group>
         </item>
 
@@ -960,7 +960,7 @@
                 <passive_effect name="ModSlots" operation="base_set" value="3,3,4,4,4,4" tier="1,2,3,4,5,6"/>
                 <passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
                 <!-- 出血付与: 25%の確率 -->
-                <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffCutBleeding" chance=".25"/>
+                <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryBleeding" chance=".25"/>
             </effect_group>
         </item>
 
@@ -1050,7 +1050,7 @@
                 <passive_effect name="ModSlots" operation="base_set" value="2,3,3,3,4,4" tier="1,2,3,4,5,6"/>
                 <passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
                 <!-- 出血付与: 20%の確率 -->
-                <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffCutBleeding" chance=".20"/>
+                <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryBleeding" chance=".20"/>
             </effect_group>
         </item>
 
@@ -1082,7 +1082,7 @@
                 <passive_effect name="ModSlots" operation="base_set" value="4,4,4,4,4,4" tier="1,2,3,4,5,6"/>
                 <passive_effect name="ModPowerBonus" operation="perc_add" value=".15" tags="EntityDamage,BlockDamage"/>
                 <!-- 出血付与: 35%の確率 -->
-                <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffCutBleeding" chance=".35"/>
+                <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryBleeding" chance=".35"/>
                 <!-- 妖刀特殊: ヒット時に自身のHPを微量吸収 -->
                 <triggered_effect trigger="onSelfPrimaryActionRayHit" action="ModifyCVar" target="self" cvar=".health" operation="add" value="2"/>
             </effect_group>
@@ -1196,7 +1196,7 @@
             <property name="DescriptionKey" value="ammoArrowWafuuDoku_desc"/>
             <property name="EconomicValue" value="18"/>
             <effect_group name="ammoArrowWafuuDoku">
-                <triggered_effect trigger="onProjectileImpact" action="AddBuff" target="other" buff="buffIll01" chance=".5"/>
+                <triggered_effect trigger="onProjectileImpact" action="AddBuff" target="other" buff="buffInjuryBleeding" chance=".5"/>
             </effect_group>
         </item>
 
@@ -1653,7 +1653,7 @@
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="perkDeepCuts"/>
                 <passive_effect name="ModSlots" operation="base_set" value="0"/>
                 <!-- 出血付与: 30%の確率 -->
-                <triggered_effect trigger="onProjectileImpact" action="AddBuff" target="other" buff="buffCutBleeding" chance=".30"/>
+                <triggered_effect trigger="onProjectileImpact" action="AddBuff" target="other" buff="buffInjuryBleeding" chance=".30"/>
             </effect_group>
         </item>
 
