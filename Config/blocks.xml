@@ -186,8 +186,8 @@
             <property name="CreativeMode" value="Player"/>
             <property name="Shape" value="New"/>
             <property name="Material" value="Mcobblestone_shapes"/>
-            <property name="Texture" value="328"/>
-            <property name="UiBackgroundTexture" value="328"/>
+            <property name="Texture" value="168"/>
+            <property name="UiBackgroundTexture" value="168"/>
             <property name="MaxDamage" value="2000"/>
             <property name="Group" value="Building,TBuilding"/>
             <property name="SortOrder1" value="0030"/>
@@ -209,8 +209,8 @@
             <property name="CreativeMode" value="Player"/>
             <property name="Shape" value="New"/>
             <property name="Material" value="Mconcrete_shapes"/>
-            <property name="Texture" value="8"/>
-            <property name="UiBackgroundTexture" value="8"/>
+            <property name="Texture" value="245"/>
+            <property name="UiBackgroundTexture" value="245"/>
             <property name="MaxDamage" value="3000"/>
             <property name="Group" value="Building,TBuilding"/>
             <property name="SortOrder1" value="0030"/>
@@ -232,8 +232,8 @@
             <property name="CreativeMode" value="Player"/>
             <property name="Shape" value="New"/>
             <property name="Material" value="Mwood_shapes"/>
-            <property name="Texture" value="241"/>
-            <property name="UiBackgroundTexture" value="241"/>
+            <property name="Texture" value="23"/>
+            <property name="UiBackgroundTexture" value="23"/>
             <property name="MaxDamage" value="1500"/>
             <property name="Group" value="Building,TBuilding"/>
             <property name="SortOrder1" value="0030"/>
@@ -256,8 +256,8 @@
             <property name="CreativeMode" value="Player"/>
             <property name="Shape" value="New"/>
             <property name="Material" value="Mcobblestone_shapes"/>
-            <property name="Texture" value="328"/>
-            <property name="UiBackgroundTexture" value="328"/>
+            <property name="Texture" value="226"/>
+            <property name="UiBackgroundTexture" value="226"/>
             <property name="MaxDamage" value="4000"/>
             <property name="Group" value="Building,TBuilding"/>
             <property name="SortOrder1" value="0030"/>
@@ -279,8 +279,8 @@
             <property name="CreativeMode" value="Player"/>
             <property name="Shape" value="New"/>
             <property name="Material" value="Mbrick_shapes"/>
-            <property name="Texture" value="7"/>
-            <property name="UiBackgroundTexture" value="7"/>
+            <property name="Texture" value="319"/>
+            <property name="UiBackgroundTexture" value="319"/>
             <property name="MaxDamage" value="3500"/>
             <property name="Group" value="Building,TBuilding"/>
             <property name="SortOrder1" value="0030"/>
@@ -306,8 +306,8 @@
             <property name="CreativeMode" value="Player"/>
             <property name="Shape" value="New"/>
             <property name="Material" value="Mwood_shapes"/>
-            <property name="Texture" value="65"/>
-            <property name="UiBackgroundTexture" value="65"/>
+            <property name="Texture" value="57"/>
+            <property name="UiBackgroundTexture" value="57"/>
             <property name="MaxDamage" value="1000"/>
             <property name="Group" value="Building,TBuilding"/>
             <property name="SortOrder1" value="0035"/>
@@ -329,8 +329,8 @@
             <property name="CreativeMode" value="Player"/>
             <property name="Shape" value="New"/>
             <property name="Material" value="Mwood_shapes"/>
-            <property name="Texture" value="241"/>
-            <property name="UiBackgroundTexture" value="241"/>
+            <property name="Texture" value="269"/>
+            <property name="UiBackgroundTexture" value="269"/>
             <property name="MaxDamage" value="1200"/>
             <property name="Group" value="Building,TBuilding"/>
             <property name="SortOrder1" value="0035"/>
@@ -352,8 +352,8 @@
             <property name="CreativeMode" value="Player"/>
             <property name="Shape" value="New"/>
             <property name="Material" value="Mcobblestone_shapes"/>
-            <property name="Texture" value="328"/>
-            <property name="UiBackgroundTexture" value="328"/>
+            <property name="Texture" value="600"/>
+            <property name="UiBackgroundTexture" value="600"/>
             <property name="MaxDamage" value="2500"/>
             <property name="Group" value="Building,TBuilding"/>
             <property name="SortOrder1" value="0035"/>
@@ -377,8 +377,8 @@
             <property name="CreativeMode" value="Player"/>
             <property name="Shape" value="New"/>
             <property name="Material" value="Mcobblestone_shapes"/>
-            <property name="Texture" value="328"/>
-            <property name="UiBackgroundTexture" value="328"/>
+            <property name="Texture" value="229"/>
+            <property name="UiBackgroundTexture" value="229"/>
             <property name="MaxDamage" value="2000"/>
             <property name="Group" value="Building,TBuilding"/>
             <property name="SortOrder1" value="0040"/>
@@ -399,8 +399,8 @@
             <property name="CreativeMode" value="Player"/>
             <property name="Shape" value="New"/>
             <property name="Material" value="Mbrick_shapes"/>
-            <property name="Texture" value="7"/>
-            <property name="UiBackgroundTexture" value="7"/>
+            <property name="Texture" value="170"/>
+            <property name="UiBackgroundTexture" value="170"/>
             <property name="MaxDamage" value="2000"/>
             <property name="Group" value="Building,TBuilding"/>
             <property name="SortOrder1" value="0040"/>
@@ -481,8 +481,8 @@
             <property name="CreativeMode" value="Player"/>
             <property name="Shape" value="New"/>
             <property name="Material" value="Mwood_shapes"/>
-            <property name="Texture" value="241"/>
-            <property name="UiBackgroundTexture" value="241"/>
+            <property name="Texture" value="269"/>
+            <property name="UiBackgroundTexture" value="269"/>
             <property name="MaxDamage" value="2000"/>
             <property name="Group" value="Building,TBuilding"/>
             <property name="SortOrder1" value="0045"/>
@@ -504,8 +504,8 @@
             <property name="CreativeMode" value="Player"/>
             <property name="Shape" value="New"/>
             <property name="Material" value="Mwood_shapes"/>
-            <property name="Texture" value="241"/>
-            <property name="UiBackgroundTexture" value="241"/>
+            <property name="Texture" value="269"/>
+            <property name="UiBackgroundTexture" value="269"/>
             <property name="MaxDamage" value="2000"/>
             <property name="Group" value="Building,TBuilding"/>
             <property name="SortOrder1" value="0045"/>
@@ -527,8 +527,8 @@
             <property name="CreativeMode" value="Player"/>
             <property name="Shape" value="New"/>
             <property name="Material" value="Mwood_shapes"/>
-            <property name="Texture" value="241"/>
-            <property name="UiBackgroundTexture" value="241"/>
+            <property name="Texture" value="311"/>
+            <property name="UiBackgroundTexture" value="311"/>
             <property name="MaxDamage" value="3000"/>
             <property name="Group" value="Building,TBuilding"/>
             <property name="SortOrder1" value="0045"/>
@@ -786,8 +786,8 @@
             <property name="CreativeMode" value="Player"/>
             <property name="Shape" value="New"/>
             <property name="Material" value="Mwood_shapes"/>
-            <property name="Texture" value="65"/>
-            <property name="UiBackgroundTexture" value="65"/>
+            <property name="Texture" value="602"/>
+            <property name="UiBackgroundTexture" value="602"/>
             <property name="MaxDamage" value="800"/>
             <property name="Group" value="Building,TBuilding"/>
             <property name="SortOrder1" value="0070"/>
@@ -872,8 +872,8 @@
             <property name="CreativeMode" value="Player"/>
             <property name="Shape" value="New"/>
             <property name="Material" value="Mcobblestone_shapes"/>
-            <property name="Texture" value="328"/>
-            <property name="UiBackgroundTexture" value="328"/>
+            <property name="Texture" value="245"/>
+            <property name="UiBackgroundTexture" value="245"/>
             <property name="MaxDamage" value="5000"/>
             <property name="Group" value="Building,TBuilding"/>
             <property name="SortOrder1" value="0080"/>
