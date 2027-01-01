@@ -15,6 +15,8 @@
 |---|---|---|
 | 妖怪の 3D モデル（Resources/WafuuEntities.unity3d の WafuuOni・WafuuKusamusha・WafuuGaki・WafuuKappa・WafuuTanuki・WafuuHannya・WafuuOnryo） | 設定画（正面・後ろ・横）を画像生成で自作 → TRELLIS.2 / Pixal3D（ComfyUI）で 3D 化 → Blender で面を減らし骨を入れ、Unity 2022.3 でまとめた | MIT |
 | アイテムのアイコン 134個（UIAtlases/ItemIconAtlas の食べ物13個以外） | 画像生成で自作（16個ずつ表に描き、切り分けて背景を抜き 160px に）。画風は版本の墨線＋朱（docs/art-direction.md） | MIT |
+| 置物・扉・刀の 3D モデル（Resources/WafuuProps.unity3d） | 置物: 設定画を画像生成で自作 → TRELLIS.2（ComfyUI）で 3D 化 → Blender で面を減らした。扉: 正面の絵を画像生成で自作し、Unity で板と開け閉めの動きを作った。刀: Blender で形を組み、柄巻き・鋼・鉄・真鍮の模様だけ画像生成 | MIT |
+| 建材ブロックの見た目 | ゲーム本体の絵（painting.xml の番号）を指定しているだけ。画像は同梱していない | — |
 | 妖怪の動き（歩き・走り・待機・攻撃・死亡。7体共通） | Mesh2Motion の動き（zombie-walk / zombie-run / zombie-idle / zombie-scratch / death-a）を骨格に合わせて変換 | 元は CC0（Mesh2Motion） |
 
 - Mesh2Motion: https://github.com/Mesh2Motion/mesh2motion-app （動きと骨は CC0、コードは MIT）

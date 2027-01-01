@@ -878,6 +878,7 @@
                        param1="CustomIcon,DescriptionKey"/>
             <property name="CustomIcon" value="meleeWpnWafuuKatana"/>
             <property name="DescriptionKey" value="meleeWpnWafuuKatana_desc"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuKatana"/>
             <property name="Tags" value="machete,melee,grunting,light,longShaft,perkFlurryOfAgility,weapon,meleeWeapon,attAgility,perkDeepCuts,canHaveCosmetic,bladeSkill,wafuuWeapon"/>
             <property name="EconomicValue" value="1200"/>
             <property name="TraderStageTemplate" value="baseTier2"/>

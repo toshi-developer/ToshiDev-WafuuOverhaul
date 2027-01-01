@@ -364,6 +364,7 @@ buffWafuuSmoke10,buffs,Buff,,,Smoke Screen,煙幕
 buffWafuuSmoke10_desc,buffs,Buff,,,"Thick smoke reduces noise by 50% for 10 seconds.","濃い煙で10秒間物音50%減少。"
 loadingTipWafuuKatana,loadingscreen,Tip,,,"The katana's curved blade excels at fast slashing attacks. Invest in Swordsmanship to unlock its true potential.","刀の反った刃は素早い斬撃に優れる。剣術に投資してその真の力を引き出せ。"
 loadingTipWafuuOnigiri,loadingscreen,Tip,,,"Rice balls (onigiri) are easy to craft and restore both food and health. A staple of any survivor's diet.","おにぎりは作るのが簡単で食料とHPの両方を回復する。生存者の主食。"
+loadingTipWafuuHyakki,loadingscreen,Tip,,,"On blood moon nights, yokai join the horde like a night parade of a hundred demons. Stronger yokai appear as your gamestage rises: gaki first, then kappa and onryo, then hannya, and finally the oni.","血月の夜、群れには妖怪が百鬼夜行のように加わる。群れが強くなるほど、餓鬼から河童・怨霊、般若、そして鬼まで現れる。"
 loadingTipWafuuOni,loadingscreen,Tip,,,"The Oni is a massive demon zombie with 800 HP. Keep your distance and use heavy weapons. It drops rare kanabo.","鬼はHP800の巨大な鬼型亡者。距離を保ち重火器で対処せよ。稀に金棒を落とす。"
 loadingTipWafuuSmithing,loadingscreen,Tip,,,"Tamahagane is high-carbon steel smelted in a traditional forge. Master the Smithing perk to craft legendary blades.","玉鋼は伝統的な炉で製錬する高炭素鋼。鍛冶の技を極めて伝説の刀を鍛えよ。"
 loadingTipWafuuKusamusha,loadingscreen,Tip,,,"The Kusamusha wears rotting samurai armor. Frontal attacks are less effective — flank it or use fire.","腐武者は朽ちた鎧を纏う。正面攻撃は効きにくい。側面から攻めるか炎を使え。"

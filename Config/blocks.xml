@@ -431,7 +431,7 @@
                 <property class="TEFeatureLockable"/>
             </property>
             <property name="Shape" value="ModelEntity"/>
-            <property name="Model" value="@:Entities/Doors/oldWoodDoor/oldWoodDoorPrefab.prefab"/>
+            <property name="Model" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuShoji"/>
             <property name="Material" value="Mwood_regular"/>
             <property name="MaxDamage" value="500"/>
             <property name="MultiBlockDim" value="1,2,1"/>
@@ -455,12 +455,14 @@
         <!-- 襖: 不透明引き戸 -->
         <block name="wafuuFusuma">
             <property name="Extends" value="wafuuShoji"/>
+            <property name="Model" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuFusuma"/>
             <property name="DescriptionKey" value="wafuuFusuma_desc"/>
         </block>
 
         <!-- 格子戸: 木製格子の戸 -->
         <block name="wafuuKoshido">
             <property name="Extends" value="wafuuShoji"/>
+            <property name="Model" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuKoshido"/>
             <property name="DescriptionKey" value="wafuuKoshido_desc"/>
             <property name="MaxDamage" value="800"/>
         </block>
@@ -468,6 +470,7 @@
         <!-- 引き戸: 一般的な木の引き戸 -->
         <block name="wafuuHikido">
             <property name="Extends" value="wafuuShoji"/>
+            <property name="Model" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHikido"/>
             <property name="DescriptionKey" value="wafuuHikido_desc"/>
             <property name="MaxDamage" value="1000"/>
         </block>
@@ -697,10 +700,11 @@
             <property name="CreativeMode" value="Player"/>
             <property name="Class" value=""/>
             <property name="Shape" value="ModelEntity"/>
-            <property name="Model" value="@:Entities/Lighting/lantern_02PlayerPrefab.prefab"/>
+            <property name="Model" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuIshidoro"/>
             <property name="Material" value="Mstone"/>
             <property name="MaxDamage" value="400"/>
             <property name="IsTerrainDecoration" value="true"/>
+            <property name="MultiBlockDim" value="1,2,1"/>
             <property name="Place" value="TowardsPlacerInverted"/>
             <property name="OnlySimpleRotations" value="true"/>
             <property name="Group" value="Building,TBuilding"/>
@@ -845,7 +849,7 @@
                 <property class="TEFeatureLockable"/>
             </property>
             <property name="Shape" value="ModelEntity"/>
-            <property name="Model" value="@:Entities/Doors/vaultDoor/vaultDoorPrefab.prefab"/>
+            <property name="Model" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuCastleGate"/>
             <property name="Material" value="Msteel"/>
             <property name="MaxDamage" value="8000"/>
             <property name="MultiBlockDim" value="1,2,1"/>
