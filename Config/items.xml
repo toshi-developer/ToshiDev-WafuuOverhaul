@@ -477,7 +477,7 @@
             </effect_group>
         </item>
         <item name="foodOden">
-            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldWan"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldOdennabe"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="150"/>
             <property name="DescriptionKey" value="foodOden_desc"/>
@@ -644,7 +644,7 @@
         <!-- ==================== 麺類 (T2-T3) ==================== -->
 
         <item name="foodUdon">
-            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldWan"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldUdon"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="150"/>
             <property name="DescriptionKey" value="foodUdon_desc"/>
@@ -657,7 +657,7 @@
             </effect_group>
         </item>
         <item name="foodSoba">
-            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldWan"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSoba"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="150"/>
             <property name="DescriptionKey" value="foodSoba_desc"/>
@@ -670,7 +670,7 @@
             </effect_group>
         </item>
         <item name="foodRamen">
-            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldWan"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldRamen"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="250"/>
             <property name="DescriptionKey" value="foodRamen_desc"/>
@@ -683,7 +683,7 @@
             </effect_group>
         </item>
         <item name="foodSomen">
-            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldWan"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldUdon"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="100"/>
             <property name="DescriptionKey" value="foodSomen_desc"/>
@@ -2282,7 +2282,7 @@
             <property name="Tags" value="resource"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldMen"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="10"/>
