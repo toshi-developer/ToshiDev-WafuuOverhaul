@@ -62,7 +62,7 @@
 | 銃・弓・投げ物 | バニラの同じ物と同じ向き（銃は銃身 +Z・弓は縦 Y で弦は -Z 側・投げ物は縦 Y）。ゲームが名前で探す空の子（銃: Handle/Hinge/Muzzle など、弓: Handle/ProjectileJoint・Attachments、投げ物: Handle/Fuse01〜03）を `<名前>.rig.txt` に書き、Unity で作る。根元に空の Animator を付ける（ゲームが武器用のコントローラーを差し込む） |
 | 弓の見た目の限り | 弦は動かない（バニラは骨入りメッシュで弦がしなる）。矢はつがえられて写る |
 
-## 防具 — 1つ目: 侍の甲冑（2027-01-02 にゲーム内で着て動いた）
+## 防具 — 三面図から作り直した 4 組（2027-01-02 合格。◎ 本人「いいと思います」）
 
 足軽・侍・大将 × 兜/胴/籠手/脛当と般若の面・狸の蓑の 14 品を、4 つのプレハブ（`Resources/WafuuArmor.unity3d` の `WafuuSamurai` `WafuuTaisho` `WafuuAshigaru` `WafuuYokai`）にまとめる。
 
