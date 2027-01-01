@@ -13,9 +13,9 @@
 
 | 素材 | 作り方・元 | ライセンス |
 |---|---|---|
-| 鬼の 3D モデル（Resources/WafuuEntities.unity3d の WafuuOni） | 設定画（正面・後ろ・横）を画像生成で自作 → TRELLIS.2 / Pixal3D（ComfyUI）で 3D 化 → Blender で面を減らし骨を入れ、Unity 2022.3 でまとめた | MIT |
+| 妖怪の 3D モデル（Resources/WafuuEntities.unity3d の WafuuOni・WafuuKusamusha・WafuuGaki・WafuuKappa・WafuuTanuki・WafuuHannya・WafuuOnryo） | 設定画（正面・後ろ・横）を画像生成で自作 → TRELLIS.2 / Pixal3D（ComfyUI）で 3D 化 → Blender で面を減らし骨を入れ、Unity 2022.3 でまとめた | MIT |
 | アイテムのアイコン 134個（UIAtlases/ItemIconAtlas の食べ物13個以外） | 画像生成で自作（16個ずつ表に描き、切り分けて背景を抜き 160px に）。画風は版本の墨線＋朱（docs/art-direction.md） | MIT |
-| 鬼の動き（歩き・走り・待機・攻撃・死亡） | Mesh2Motion の動き（zombie-walk / zombie-run / zombie-idle / zombie-scratch / death-a）を骨格に合わせて変換 | 元は CC0（Mesh2Motion） |
+| 妖怪の動き（歩き・走り・待機・攻撃・死亡。7体共通） | Mesh2Motion の動き（zombie-walk / zombie-run / zombie-idle / zombie-scratch / death-a）を骨格に合わせて変換 | 元は CC0（Mesh2Motion） |
 
 - Mesh2Motion: https://github.com/Mesh2Motion/mesh2motion-app （動きと骨は CC0、コードは MIT）
 - 3D 化に使ったモデルの利用条件（TRELLIS.2 は MIT、画像の特徴を読む DINOv3 は Meta の DINOv3 License）は、配布の前にもう一度確かめる
