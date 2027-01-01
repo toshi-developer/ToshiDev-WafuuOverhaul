@@ -1391,6 +1391,13 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="200,400" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="lightArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuAshigaru"/>
+            <property name="TransformName" value="head"/>
+            <property name="Excludes" value=""/>
+            <property name="HairMaskType" value="Hat"/>
+            <property name="FacialHairMaskType" value="Full"/>
+        </property>
         </item>
 
         <item name="armorWafuuAshigaruChest">
@@ -1414,6 +1421,11 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="300,600" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="lightArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuAshigaru"/>
+            <property name="TransformName" value="body"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <item name="armorWafuuAshigaruGloves">
@@ -1437,6 +1449,11 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="150,300" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="lightArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuAshigaru"/>
+            <property name="TransformName" value="hands"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <item name="armorWafuuAshigaruLegs">
@@ -1462,6 +1479,11 @@
                 <!-- 足軽セットボーナス: 移動速度低下軽減 -->
                 <passive_effect name="RunSpeed" operation="perc_add" value=".03"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuAshigaru"/>
+            <property name="TransformName" value="feet"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <!-- ==================== 侍甲冑 (Samurai) — T2 中装 ==================== -->
@@ -1487,6 +1509,13 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="300,600" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="mediumArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuSamurai"/>
+            <property name="TransformName" value="head"/>
+            <property name="Excludes" value=""/>
+            <property name="HairMaskType" value="Hat"/>
+            <property name="FacialHairMaskType" value="Full"/>
+        </property>
         </item>
 
         <item name="armorWafuuSamuraiChest">
@@ -1512,6 +1541,11 @@
                 <!-- 侍セットボーナス: 近接ダメージ軽減 + 出血耐性 -->
                 <passive_effect name="BuffResistance" operation="base_add" value="0.05" tags="buffCutBleeding,buffInjuryBleedingTwo"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuSamurai"/>
+            <property name="TransformName" value="body"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <item name="armorWafuuSamuraiGloves">
@@ -1535,6 +1569,11 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="250,500" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="mediumArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuSamurai"/>
+            <property name="TransformName" value="hands"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <item name="armorWafuuSamuraiLegs">
@@ -1558,6 +1597,11 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="280,560" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="mediumArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuSamurai"/>
+            <property name="TransformName" value="feet"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <!-- ==================== 忍装束 (Shinobi) — T2 ステルス軽装 ==================== -->
@@ -1585,6 +1629,13 @@
                 <!-- 忍セットボーナス: ステルス + 移動速度↑ -->
                 <passive_effect name="RunSpeed" operation="perc_add" value=".02"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuShinobi"/>
+            <property name="TransformName" value="head"/>
+            <property name="Excludes" value=""/>
+            <property name="HairMaskType" value="None"/>
+            <property name="FacialHairMaskType" value="None"/>
+        </property>
         </item>
 
         <item name="armorWafuuShinobiChest">
@@ -1610,6 +1661,11 @@
                 <!-- 忍セットボーナス: ステルス強化 -->
                 <passive_effect name="NoiseMultiplier" operation="perc_add" value="-.10"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuShinobi"/>
+            <property name="TransformName" value="body"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <item name="armorWafuuShinobiGloves">
@@ -1633,6 +1689,11 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="150,300" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="lightArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuShinobi"/>
+            <property name="TransformName" value="hands"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <item name="armorWafuuShinobiLegs">
@@ -1657,6 +1718,11 @@
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="lightArmorDeg"/>
                 <passive_effect name="RunSpeed" operation="perc_add" value=".03"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuShinobi"/>
+            <property name="TransformName" value="feet"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <!-- ==================== 大将甲冑 (Taisho) — T3 重装 ==================== -->
@@ -1682,6 +1748,13 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="400,800" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="heavyArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuTaisho"/>
+            <property name="TransformName" value="head"/>
+            <property name="Excludes" value=""/>
+            <property name="HairMaskType" value="Hat"/>
+            <property name="FacialHairMaskType" value="Full"/>
+        </property>
         </item>
 
         <item name="armorWafuuTaishoChest">
@@ -1707,6 +1780,11 @@
                 <!-- 大将セットボーナス: 全ダメージ軽減 -->
                 <passive_effect name="PhysicalDamageResist" operation="base_add" value="5"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuTaisho"/>
+            <property name="TransformName" value="body"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <item name="armorWafuuTaishoGloves">
@@ -1730,6 +1808,11 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="350,700" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="heavyArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuTaisho"/>
+            <property name="TransformName" value="hands"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <item name="armorWafuuTaishoLegs">
@@ -1753,6 +1836,11 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="400,800" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="heavyArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuTaisho"/>
+            <property name="TransformName" value="feet"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
 
@@ -2214,6 +2302,7 @@
 
         <!-- 般若の面装備: 頭部防具。近接攻撃+15%、威嚇効果 -->
         <item name="armorWafuuHannyaMask">
+            <property name="Extends" value="armorLightMaster"/>
             <property name="Tags" value="head,armor,armorHead,lightArmor,lightArmorDeg,armorLightSkill,wafuuArmor"/>
             <property name="HoldType" value="70"/>
             <property name="DisplayType" value="armorRogueHelmet"/>
@@ -2228,7 +2317,7 @@
             <property name="CustomIcon" value="armorWafuuHannyaMask"/>
             <property name="DescriptionKey" value="armorWafuuHannyaMask_desc"/>
             <property name="Group" value="Armor"/>
-            <property name="EquipSlot" value="Face"/>
+            <property name="EquipSlot" value="Head"/>
             <property name="UnlockedBy" value="perkWafuuSmithing"/>
             <effect_group name="WafuuHannyaMask">
                 <passive_effect name="ModSlots" operation="base_set" value="2,2,3,3,4,4" tier="1,2,3,4,5,6"/>
@@ -2243,6 +2332,11 @@
                 <triggered_effect trigger="onSelfEquipStart" action="AddBuff" buff="buffWafuuHannyaAura"/>
                 <triggered_effect trigger="onSelfEquipStop" action="RemoveBuff" buff="buffWafuuHannyaAura"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuYokai"/>
+            <property name="TransformName" value="head"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <!-- 水遁の巻物: 消費アイテム。水中呼吸 180 秒 -->
@@ -2274,6 +2368,7 @@
 
         <!-- 化かし衣: 胸部軽装鎧。騒音-30%、ステルスボーナス -->
         <item name="armorWafuuTanukiCloak">
+            <property name="Extends" value="armorLightMaster"/>
             <property name="Tags" value="chest,armor,armorChest,lightArmor,lightArmorDeg,armorLightSkill,wafuuArmor"/>
             <property name="HoldType" value="70"/>
             <property name="DisplayType" value="armorRogueOutfit"/>
@@ -2302,6 +2397,11 @@
                 <passive_effect name="NoiseMultiplier" operation="perc_add" value="-.30"/>
                 <passive_effect name="EntityDamage" operation="perc_add" value=".15" tags="perkNightStalker"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuYokai"/>
+            <property name="TransformName" value="body"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
     </append>
