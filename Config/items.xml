@@ -1117,6 +1117,8 @@
         <item name="gunBowWafuuWakyuu">
             <property name="Extends" value="gunBowT1WoodenBow"
                        param1="CustomIcon,DescriptionKey"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuWakyuu"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="CustomIcon" value="gunBowWafuuWakyuu"/>
             <property name="DescriptionKey" value="gunBowWafuuWakyuu_desc"/>
             <property name="Tags" value="weapon,ranged,bowDrawPenalty,archery,bow,attAgility,perkArchery,canHaveCosmetic,bowSkill,wafuuWeapon"/>
@@ -1141,6 +1143,8 @@
         <item name="gunBowWafuuHankyuu">
             <property name="Extends" value="gunBowT1WoodenBow"
                        param1="CustomIcon,DescriptionKey"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHankyuu"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="CustomIcon" value="gunBowWafuuHankyuu"/>
             <property name="DescriptionKey" value="gunBowWafuuHankyuu_desc"/>
             <property name="Tags" value="weapon,ranged,bowDrawPenalty,archery,bow,attAgility,perkArchery,canHaveCosmetic,bowSkill,wafuuWeapon"/>
@@ -1165,6 +1169,8 @@
         <item name="gunRifleWafuuTanegashima">
             <property name="Extends" value="gunRifleT0PipeRifle"
                        param1="CustomIcon,DescriptionKey"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuTanegashima"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="CustomIcon" value="gunRifleWafuuTanegashima"/>
             <property name="DescriptionKey" value="gunRifleWafuuTanegashima_desc"/>
             <property name="Tags" value="weapon,ranged,holdBreathAiming,reloadPenalty,gun,attPerception,perkDeadEye,canHaveCosmetic,rifleSkill,wafuuWeapon"/>
@@ -1630,6 +1636,8 @@
         <item name="thrownWafuuShuriken">
             <property name="Extends" value="thrownDynamite"
                        param1="CustomIcon,DescriptionKey,Group"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuShuriken"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="CustomIcon" value="thrownWafuuShuriken"/>
             <property name="DescriptionKey" value="thrownWafuuShuriken_desc"/>
             <property name="Tags" value="weapon,ranged,thrown,attAgility,perkDeepCuts,wafuuWeapon,thrownWeapon"/>
@@ -1655,6 +1663,8 @@
         <item name="thrownWafuuKunai">
             <property name="Extends" value="thrownDynamite"
                        param1="CustomIcon,DescriptionKey,Group"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuKunai"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="CustomIcon" value="thrownWafuuKunai"/>
             <property name="DescriptionKey" value="thrownWafuuKunai_desc"/>
             <property name="Tags" value="weapon,ranged,thrown,attAgility,perkDeepCuts,wafuuWeapon,thrownWeapon"/>
@@ -1680,6 +1690,8 @@
         <item name="thrownWafuuSmokeBomb">
             <property name="Extends" value="thrownDynamite"
                        param1="CustomIcon,DescriptionKey,Group"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuSmokeBomb"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="CustomIcon" value="thrownWafuuSmokeBomb"/>
             <property name="DescriptionKey" value="thrownWafuuSmokeBomb_desc"/>
             <property name="Tags" value="weapon,ranged,thrown,attAgility,wafuuWeapon,thrownWeapon,utility"/>
