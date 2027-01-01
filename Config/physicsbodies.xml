@@ -1,0 +1,63 @@
+<configs>
+    <!-- 独自の 3D モデル（骨の名前が Kimodo SOMA 形式: Hips/Spine1/Spine2/Chest …）の当たり判定とラグドール。
+         path は骨の根元（tag E_BP_BipedRoot）からの相対。骨にはプレハブの側で Collider を付けてある -->
+    <append xpath="/bodies">
+        <body name="wafuuSomaStandard">
+            <collider><property name="tag" value="E_BP_Body"/><property name="path" value="Hips"/>
+                <property name="collisionLayer" value="0"/><property name="ragdollLayer" value="21"/>
+                <property name="collisionScale" value="1 1 1"/><property name="ragdollScale" value="1 1 1"/>
+                <property name="collisionOffset" value="0 0 0"/><property name="ragdollOffset" value="0 0 0"/>
+                <property name="type" value="Detail"/><property name="flags" value="collision;ragdoll"/></collider>
+            <collider><property name="tag" value="E_BP_Body"/><property name="path" value="Hips/Spine1/Spine2"/>
+                <property name="collisionLayer" value="0"/><property name="ragdollLayer" value="21"/>
+                <property name="collisionScale" value="1 1 1"/><property name="ragdollScale" value="1 1 1"/>
+                <property name="collisionOffset" value="0 0 0"/><property name="ragdollOffset" value="0 0 0"/>
+                <property name="type" value="Detail"/><property name="flags" value="collision;ragdoll"/></collider>
+            <collider><property name="tag" value="E_BP_Head"/><property name="path" value="Hips/Spine1/Spine2/Chest/Neck1/Neck2/Head"/>
+                <property name="collisionLayer" value="0"/><property name="ragdollLayer" value="21"/>
+                <property name="collisionScale" value="1 1 1"/><property name="ragdollScale" value="1 1 1"/>
+                <property name="collisionOffset" value="0 0 0"/><property name="ragdollOffset" value="0 0 0"/>
+                <property name="type" value="Detail"/><property name="flags" value="collision;ragdoll"/></collider>
+            <collider><property name="tag" value="E_BP_LArm"/><property name="path" value="Hips/Spine1/Spine2/Chest/LeftShoulder/LeftArm"/>
+                <property name="collisionLayer" value="0"/><property name="ragdollLayer" value="21"/>
+                <property name="collisionScale" value="1 1 1"/><property name="ragdollScale" value="1 1 1"/>
+                <property name="collisionOffset" value="0 0 0"/><property name="ragdollOffset" value="0 0 0"/>
+                <property name="type" value="Detail"/><property name="flags" value="collision;ragdoll"/></collider>
+            <collider><property name="tag" value="E_BP_LLowerArm"/><property name="path" value="Hips/Spine1/Spine2/Chest/LeftShoulder/LeftArm/LeftForeArm"/>
+                <property name="collisionLayer" value="0"/><property name="ragdollLayer" value="21"/>
+                <property name="collisionScale" value="1 1 1"/><property name="ragdollScale" value="1 1 1"/>
+                <property name="collisionOffset" value="0 0 0"/><property name="ragdollOffset" value="0 0 0"/>
+                <property name="type" value="Detail"/><property name="flags" value="collision;ragdoll"/></collider>
+            <collider><property name="tag" value="E_BP_RArm"/><property name="path" value="Hips/Spine1/Spine2/Chest/RightShoulder/RightArm"/>
+                <property name="collisionLayer" value="0"/><property name="ragdollLayer" value="21"/>
+                <property name="collisionScale" value="1 1 1"/><property name="ragdollScale" value="1 1 1"/>
+                <property name="collisionOffset" value="0 0 0"/><property name="ragdollOffset" value="0 0 0"/>
+                <property name="type" value="Detail"/><property name="flags" value="collision;ragdoll"/></collider>
+            <collider><property name="tag" value="E_BP_RLowerArm"/><property name="path" value="Hips/Spine1/Spine2/Chest/RightShoulder/RightArm/RightForeArm"/>
+                <property name="collisionLayer" value="0"/><property name="ragdollLayer" value="21"/>
+                <property name="collisionScale" value="1 1 1"/><property name="ragdollScale" value="1 1 1"/>
+                <property name="collisionOffset" value="0 0 0"/><property name="ragdollOffset" value="0 0 0"/>
+                <property name="type" value="Detail"/><property name="flags" value="collision;ragdoll"/></collider>
+            <collider><property name="tag" value="E_BP_LLeg"/><property name="path" value="Hips/LeftLeg"/>
+                <property name="collisionLayer" value="0"/><property name="ragdollLayer" value="21"/>
+                <property name="collisionScale" value="1 1 1"/><property name="ragdollScale" value="1 1 1"/>
+                <property name="collisionOffset" value="0 0 0"/><property name="ragdollOffset" value="0 0 0"/>
+                <property name="type" value="Detail"/><property name="flags" value="collision;ragdoll"/></collider>
+            <collider><property name="tag" value="E_BP_LLowerLeg"/><property name="path" value="Hips/LeftLeg/LeftShin"/>
+                <property name="collisionLayer" value="0"/><property name="ragdollLayer" value="21"/>
+                <property name="collisionScale" value="1 1 1"/><property name="ragdollScale" value="1 1 1"/>
+                <property name="collisionOffset" value="0 0 0"/><property name="ragdollOffset" value="0 0 0"/>
+                <property name="type" value="Detail"/><property name="flags" value="collision;ragdoll"/></collider>
+            <collider><property name="tag" value="E_BP_RLeg"/><property name="path" value="Hips/RightLeg"/>
+                <property name="collisionLayer" value="0"/><property name="ragdollLayer" value="21"/>
+                <property name="collisionScale" value="1 1 1"/><property name="ragdollScale" value="1 1 1"/>
+                <property name="collisionOffset" value="0 0 0"/><property name="ragdollOffset" value="0 0 0"/>
+                <property name="type" value="Detail"/><property name="flags" value="collision;ragdoll"/></collider>
+            <collider><property name="tag" value="E_BP_RLowerLeg"/><property name="path" value="Hips/RightLeg/RightShin"/>
+                <property name="collisionLayer" value="0"/><property name="ragdollLayer" value="21"/>
+                <property name="collisionScale" value="1 1 1"/><property name="ragdollScale" value="1 1 1"/>
+                <property name="collisionOffset" value="0 0 0"/><property name="ragdollOffset" value="0 0 0"/>
+                <property name="type" value="Detail"/><property name="flags" value="collision;ragdoll"/></collider>
+        </body>
+    </append>
+</configs>

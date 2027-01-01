@@ -1,0 +1,21 @@
+# Asset credits / 素材の出どころ
+
+この MOD に含まれる素材ごとに、作り方・元・ライセンスを書く。
+出どころと利用条件がはっきりしない素材は入れない。
+
+| 素材 | 作り方・元 | ライセンス |
+|---|---|---|
+| Config/*.xml・Localization | 自作 | MIT（LICENSE） |
+| アイテムのアイコン（色つきの四角に文字の仮のもの 134個） | 自作（仮。作り直し予定） | MIT |
+| 食べ物のアイコン 13個（foodKatsudon ほか） | 提供を受けたイラスト | 確認中 |
+| 画面の部品・背景（UIAtlases/WafuuUIAtlas、Resources） | 自作（作り直し予定） | MIT |
+
+## 作り直した素材
+
+| 素材 | 作り方・元 | ライセンス |
+|---|---|---|
+| 鬼の 3D モデル（Resources/WafuuEntities.unity3d の WafuuOni） | 設定画（正面・後ろ・横）を画像生成で自作 → TRELLIS.2 / Pixal3D（ComfyUI）で 3D 化 → Blender で面を減らし骨を入れ、Unity 2022.3 でまとめた | MIT |
+| 鬼の動き（歩き・走り・待機・攻撃・死亡） | Mesh2Motion の動き（zombie-walk / zombie-run / zombie-idle / zombie-scratch / death-a）を骨格に合わせて変換 | 元は CC0（Mesh2Motion） |
+
+- Mesh2Motion: https://github.com/Mesh2Motion/mesh2motion-app （動きと骨は CC0、コードは MIT）
+- 3D 化に使ったモデルの利用条件（TRELLIS.2 は MIT、画像の特徴を読む DINOv3 は Meta の DINOv3 License）は、配布の前にもう一度確かめる
