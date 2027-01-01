@@ -821,6 +821,8 @@
                        param1="CustomIcon,DescriptionKey,Group"/>
             <property name="CustomIcon" value="meleeWpnWafuuBokuto"/>
             <property name="DescriptionKey" value="meleeWpnWafuuBokuto_desc"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuBokuto"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="Tags" value="blunt,club,melee,grunting,light,longShaft,perkFlurryOfStrength,weapon,meleeWeapon,attStrength,perkPummelPete,canHaveCosmetic,clubSkill,wafuuWeapon"/>
             <property name="Group" value="Ammo/Weapons,Melee Weapons"/>
             <property name="EconomicValue" value="250"/>
@@ -879,6 +881,7 @@
             <property name="CustomIcon" value="meleeWpnWafuuKatana"/>
             <property name="DescriptionKey" value="meleeWpnWafuuKatana_desc"/>
             <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuKatana"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="Tags" value="machete,melee,grunting,light,longShaft,perkFlurryOfAgility,weapon,meleeWeapon,attAgility,perkDeepCuts,canHaveCosmetic,bladeSkill,wafuuWeapon"/>
             <property name="EconomicValue" value="1200"/>
             <property name="TraderStageTemplate" value="baseTier2"/>
@@ -942,6 +945,8 @@
                        param1="CustomIcon,DescriptionKey"/>
             <property name="CustomIcon" value="meleeWpnWafuuTachi"/>
             <property name="DescriptionKey" value="meleeWpnWafuuTachi_desc"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuTachi"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="Tags" value="machete,melee,grunting,light,longShaft,perkFlurryOfAgility,weapon,meleeWeapon,attAgility,perkDeepCuts,canHaveCosmetic,bladeSkill,wafuuWeapon"/>
             <property name="EconomicValue" value="1800"/>
             <property name="TraderStageTemplate" value="baseTier3"/>
@@ -1002,6 +1007,8 @@
                        param1="CustomIcon,DescriptionKey"/>
             <property name="CustomIcon" value="meleeWpnWafuuKanabo"/>
             <property name="DescriptionKey" value="meleeWpnWafuuKanabo_desc"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuKanabo"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="Tags" value="blunt,club,melee,grunting,light,longShaft,perkFlurryOfStrength,weapon,meleeWeapon,attStrength,perkPummelPete,canHaveCosmetic,clubSkill,wafuuWeapon"/>
             <property name="EconomicValue" value="2000"/>
             <property name="TraderStageTemplate" value="baseTier3"/>
@@ -1032,6 +1039,8 @@
                        param1="CustomIcon,DescriptionKey"/>
             <property name="CustomIcon" value="meleeWpnWafuuKusarigama"/>
             <property name="DescriptionKey" value="meleeWpnWafuuKusarigama_desc"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuKusarigama"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="Tags" value="machete,melee,grunting,light,longShaft,perkFlurryOfAgility,weapon,meleeWeapon,attAgility,perkDeepCuts,canHaveCosmetic,bladeSkill,wafuuWeapon"/>
             <property name="EconomicValue" value="1600"/>
             <property name="TraderStageTemplate" value="baseTier3"/>
@@ -1064,6 +1073,8 @@
                        param1="CustomIcon,DescriptionKey"/>
             <property name="CustomIcon" value="meleeWpnWafuuDemonBlade"/>
             <property name="DescriptionKey" value="meleeWpnWafuuDemonBlade_desc"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuDemonBlade"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="Tags" value="machete,melee,grunting,light,longShaft,perkFlurryOfAgility,weapon,meleeWeapon,attAgility,perkDeepCuts,canHaveCosmetic,bladeSkill,wafuuWeapon"/>
             <property name="EconomicValue" value="3500"/>
             <property name="TraderStageTemplate" value="baseTier3"/>
@@ -1987,9 +1998,10 @@
         <!-- 鬼金棒: T4 上位金棒。鬼の角を使ったクラフト専用 -->
         <item name="meleeWpnWafuuOniKanabo">
             <property name="Tags" value="blunt,club,melee,grunting,light,longShaft,perkFlurryOfStrength,weapon,meleeWeapon,attStrength,perkPummelPete,canHaveCosmetic,clubSkill,wafuuWeapon"/>
-            <property name="HoldType" value="41"/>
+            <property name="HoldType" value="2"/>
             <property name="DisplayType" value="meleeClub"/>
-            <property name="Meshfile" value="@:Other/Items/Melee/SteelClubPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuOniKanabo"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="DropMeshfile" value="@:Other/Items/Melee/steel_club_droppedPrefab.prefab"/>
             <property name="Material" value="Mwood"/>
             <property name="Stacknumber" value="1"/>
