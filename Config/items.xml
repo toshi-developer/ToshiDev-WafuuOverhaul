@@ -1630,7 +1630,7 @@
                 <passive_effect name="RunSpeed" operation="perc_add" value=".02"/>
             </effect_group>
         <property class="SDCS">
-            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuShinobi"/>
+            <property name="Prefab" value="@:Entities/Player/{sex}/Gear/Stealth/gear{sex}StealthPrefab.prefab"/>
             <property name="TransformName" value="head"/>
             <property name="Excludes" value=""/>
             <property name="HairMaskType" value="None"/>
@@ -1662,9 +1662,9 @@
                 <passive_effect name="NoiseMultiplier" operation="perc_add" value="-.10"/>
             </effect_group>
         <property class="SDCS">
-            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuShinobi"/>
+            <property name="Prefab" value="@:Entities/Player/{sex}/Gear/Stealth/gear{sex}StealthPrefab.prefab"/>
             <property name="TransformName" value="body"/>
-            <property name="Excludes" value=""/>
+            <property name="Excludes" value="body"/>
         </property>
         </item>
 
@@ -1690,9 +1690,9 @@
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="lightArmorDeg"/>
             </effect_group>
         <property class="SDCS">
-            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuShinobi"/>
+            <property name="Prefab" value="@:Entities/Player/{sex}/Gear/Stealth/gear{sex}StealthPrefab.prefab"/>
             <property name="TransformName" value="hands"/>
-            <property name="Excludes" value=""/>
+            <property name="Excludes" value="hands"/>
         </property>
         </item>
 
@@ -1719,9 +1719,9 @@
                 <passive_effect name="RunSpeed" operation="perc_add" value=".03"/>
             </effect_group>
         <property class="SDCS">
-            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuShinobi"/>
+            <property name="Prefab" value="@:Entities/Player/{sex}/Gear/Stealth/gear{sex}StealthPrefab.prefab"/>
             <property name="TransformName" value="feet"/>
-            <property name="Excludes" value=""/>
+            <property name="Excludes" value="feet"/>
         </property>
         </item>
 

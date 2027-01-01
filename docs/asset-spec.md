@@ -64,13 +64,16 @@
 
 ## 防具 — 1つ目: 侍の甲冑（2027-01-02 にゲーム内で着て動いた）
 
-18 品（足軽・侍・忍・大将 × 兜/胴/籠手/脛当、般若の面、狸の蓑）を 5 つのプレハブ（`Resources/WafuuArmor.unity3d` の `WafuuSamurai` `WafuuTaisho` `WafuuAshigaru` `WafuuShinobi` `WafuuYokai`）にまとめる。
+足軽・侍・大将 × 兜/胴/籠手/脛当と般若の面・狸の蓑の 14 品を、4 つのプレハブ（`Resources/WafuuArmor.unity3d` の `WafuuSamurai` `WafuuTaisho` `WafuuAshigaru` `WafuuYokai`）にまとめる。
+
+- 忍の 4 品は、バニラの隠密装備の見た目（`@:Entities/Player/{sex}/Gear/Stealth/gear{sex}StealthPrefab.prefab`）を参照する。◎ 本人（2027-01-02）: 「忍び装束はクオリティ上がらなさそうだからいいや。」→「バニラの隠密装備を借りる」
+- 兜の鉢は額の高さまで下げ、鉢の内側に裏張りを付ける（浮かせると縁と額の間から空が見える）
 
 - 作り方: 部品（鉢・錏・札板・袖・草摺・籠手・佩楯・臑当・足袋など）を Blender を使わず Python で組む（`wafuu-work/armor/tools/armor.py`）。バニラの体のメッシュや重みは使わない（形合わせの目安に、手元でだけ重ねて見る）
 - 骨: プレイヤーと**同じ名前・同じ親子**（Origin/Hips/Spine/Spine1/…）で骨を持たせる。ゲームは名前でプレイヤーの骨に付け替える。**骨を Origin の直下に平たく並べると、ゲームがそれを別の骨として足してしまい、着替えのたびに骨格が壊れる**（Neck が見つからない例外）
 - 重み: 部品ごとに骨 1〜2 本。胴は Hips〜Neck の鎖に沿って振り分け、腕・脚は関節の前後で 2 本に振り分ける
 - 面の向き: ゲームは裏面を描かない。筒は外向きにそろえ、板は両面にする（Blender の確認画面は両面を描くので気づけない）
 - 模様: 2048² の 1 枚を全組で共有（上半分に威・黒漆・鉢・藍・金箔・革・麻、下半分は武器の模様の流用）
-- XML: 各品に `<property class="SDCS">`。Prefab は `#@modfolder:Resources/WafuuArmor.unity3d?<組>`、TransformName は head/body/hands/feet、Excludes は空（素肌の体を残し、その上に重ねる）。兜は HairMaskType Hat・FacialHairMaskType Full、忍の頭巾は両方 None（髪も髭も隠す）
+- XML: 各品に `<property class="SDCS">`。Prefab は `#@modfolder:Resources/WafuuArmor.unity3d?<組>`、TransformName は head/body/hands/feet、Excludes は空（素肌の体を残し、その上に重ねる）。兜は HairMaskType Hat・FacialHairMaskType Full
 - 男女: 1 つの形を両方に使う（骨の名前で付くので体格差は骨の位置に追従する）。胸・腰まわりは女性の体に合わせて大きめに取る
 - 試験: 試験の仕組みの `wear=組1a,組1b,…;組2…` で、三人称にして体の周りの 4 方向から撮る。試験用の人物設定は顔の型 1 番で作り直す（0 番だと体そのものが組み上がらない）
