@@ -7,7 +7,7 @@
 |---|---|---|
 | Config/*.xml・Localization | 自作 | MIT（LICENSE） |
 | アイテムのアイコン（色つきの四角に文字の仮のもの 134個） | 自作（仮。作り直し予定） | MIT |
-| 食べ物のアイコン 13個（foodKatsudon ほか） | 提供を受けたイラスト | 確認中 |
+| 食べ物のアイコン 13個（foodKatsudon ほか） | イラスト: のい | 作者の許可を得てこの MOD に同梱。MIT の対象外（MOD から取り出して別の用途に使うときは作者に確認） |
 | 画面の部品・背景（UIAtlases/WafuuUIAtlas、Resources） | 自作（作り直し予定） | MIT |
 
 ## 作り直した素材
