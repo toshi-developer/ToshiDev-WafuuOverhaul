@@ -848,6 +848,8 @@
         <item name="meleeWpnWafuuTakeyari">
             <property name="Extends" value="meleeWpnSpearT0StoneSpear"
                        param1="CustomIcon,DescriptionKey,Group"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuTakeyariSpear"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="CustomIcon" value="meleeWpnWafuuTakeyari"/>
             <property name="DescriptionKey" value="meleeWpnWafuuTakeyari_desc"/>
             <property name="Tags" value="melee,grunting,medium,weapon,meleeWeapon,longShaft,attPerception,perkJavelinMaster,perkFlurryOfPerception,canHaveCosmetic,spearSkill,wafuuWeapon"/>
@@ -910,6 +912,8 @@
         <item name="meleeWpnWafuuNaginata">
             <property name="Extends" value="meleeWpnSpearT1IronSpear"
                        param1="CustomIcon,DescriptionKey"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuNaginata"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="CustomIcon" value="meleeWpnWafuuNaginata"/>
             <property name="DescriptionKey" value="meleeWpnWafuuNaginata_desc"/>
             <property name="Tags" value="melee,grunting,medium,weapon,meleeWeapon,longShaft,attPerception,perkJavelinMaster,perkFlurryOfPerception,canHaveCosmetic,spearSkill,wafuuWeapon"/>
@@ -975,6 +979,8 @@
         <item name="meleeWpnWafuuJumonjiYari">
             <property name="Extends" value="meleeWpnSpearT3SteelSpear"
                        param1="CustomIcon,DescriptionKey"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuJumonjiYari"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="CustomIcon" value="meleeWpnWafuuJumonjiYari"/>
             <property name="DescriptionKey" value="meleeWpnWafuuJumonjiYari_desc"/>
             <property name="Tags" value="melee,grunting,medium,weapon,meleeWeapon,longShaft,attPerception,perkJavelinMaster,perkFlurryOfPerception,canHaveCosmetic,spearSkill,wafuuWeapon"/>
