@@ -19,6 +19,7 @@
 | 防具の 3D モデル（Resources/WafuuArmor.unity3d） | 足軽・侍・大将の甲冑と般若の面・狸の蓑: Python で形を組み（バニラのメッシュは不使用）、形は組ごとに画像生成で描いた三面図の輪郭に合わせた。模様（威・黒漆・兜の鉢・藍染・金箔・革・麻・藁・狸の毛皮・羅紗・金襴）と般若の面の顔の絵だけ画像生成。忍の4品はゲーム本体の隠密装備を参照するだけで、MOD には入れていない | MIT |
 | 建材ブロックの見た目 | ゲーム本体の絵（painting.xml の番号）を指定しているだけ。画像は同梱していない | — |
 | 妖怪の動き（歩き・走り・待機・攻撃・死亡。7体共通） | Mesh2Motion の動き（zombie-walk / zombie-run / zombie-idle / zombie-scratch / death-a）を骨格に合わせて変換 | 元は CC0（Mesh2Motion） |
+| 妖怪の演出（墨散り・鬼火。Resources/WafuuEntities.unity3d の中） | 絵は Python で自作（flipbook.py）、粒の動きは Unity の ParticleSystem で組んだ | MIT |
 
 - Mesh2Motion: https://github.com/Mesh2Motion/mesh2motion-app （動きと骨は CC0、コードは MIT）
 - 3D 化に使ったモデルの利用条件（TRELLIS.2 は MIT、画像の特徴を読む DINOv3 は Meta の DINOv3 License）は、配布の前にもう一度確かめる

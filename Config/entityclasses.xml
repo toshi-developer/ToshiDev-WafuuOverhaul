@@ -19,6 +19,7 @@
             ベース: zombieSoldier（戦闘向け体格）
         -->
         <entity_class name="zombieWafuuKusamusha" extends="zombieTemplateMale">
+            <property name="HasRagdoll" value="false"/>  <!-- V3.5 は倒れると必ずラグドールになる（EModelBase.OnDeath）。倒れる動きの始まりで墨散りを出すため、妖怪は動きで倒れる -->
             <property name="UserSpawnType" value="Menu"/>
             <property name="Tags" value="entity,zombie,walker,allbiome,wafuuZombie"/>
             <property name="Mesh" value="#@modfolder:Resources/WafuuEntities.unity3d?WafuuKusamusha"/>
@@ -56,6 +57,7 @@
             ベース: zombieSpider（這うモーション → 不気味さ）
         -->
         <entity_class name="zombieWafuuOnryo" extends="zombieTemplateMale">
+            <property name="HasRagdoll" value="false"/>  <!-- V3.5 は倒れると必ずラグドールになる（EModelBase.OnDeath）。倒れる動きの始まりで墨散りを出すため、妖怪は動きで倒れる -->
             <property name="UserSpawnType" value="Menu"/>
             <property name="Tags" value="entity,zombie,walker,allbiome,wafuuZombie"/>
             <property name="Mesh" value="#@modfolder:Resources/WafuuEntities.unity3d?WafuuOnryo"/>
@@ -92,6 +94,7 @@
             ベース: zombieFemaleFat（丸い体型 → 餓鬼感） ※ extends zombieTemplateMale 直系が理想だが model 制約で
         -->
         <entity_class name="zombieWafuuGaki" extends="zombieTemplateMale">
+            <property name="HasRagdoll" value="false"/>  <!-- V3.5 は倒れると必ずラグドールになる（EModelBase.OnDeath）。倒れる動きの始まりで墨散りを出すため、妖怪は動きで倒れる -->
             <property name="UserSpawnType" value="Menu"/>
             <property name="Tags" value="entity,zombie,walker,allbiome,wafuuZombie"/>
             <property name="Mesh" value="#@modfolder:Resources/WafuuEntities.unity3d?WafuuGaki"/>
@@ -127,6 +130,7 @@
             ベース: zombieMoe（大型体格）
         -->
         <entity_class name="zombieWafuuOni" extends="zombieTemplateMale">
+            <property name="HasRagdoll" value="false"/>  <!-- V3.5 は倒れると必ずラグドールになる（EModelBase.OnDeath）。倒れる動きの始まりで墨散りを出すため、妖怪は動きで倒れる -->
             <!-- 独自の 3D モデル（Resources/WafuuEntities.unity3d）。バニラのゾンビを継ぐと別の材質や部位欠損の設定まで継ぐので、雛形から作る -->
             <property name="Tags" value="entity,zombie,walker,allbiome,wafuuZombie"/>
             <property name="UserSpawnType" value="Menu"/>
@@ -166,6 +170,7 @@
             ベース: zombieFatHawaiian（ずんぐり体型）
         -->
         <entity_class name="zombieWafuuKappa" extends="zombieTemplateMale">
+            <property name="HasRagdoll" value="false"/>  <!-- V3.5 は倒れると必ずラグドールになる（EModelBase.OnDeath）。倒れる動きの始まりで墨散りを出すため、妖怪は動きで倒れる -->
             <property name="UserSpawnType" value="Menu"/>
             <property name="Tags" value="entity,zombie,walker,allbiome,wafuuZombie"/>
             <property name="Mesh" value="#@modfolder:Resources/WafuuEntities.unity3d?WafuuKappa"/>
@@ -203,6 +208,7 @@
             ベース: zombieJoe（普通の男性ゾンビ → 擬態感）
         -->
         <entity_class name="zombieWafuuBakeTanuki" extends="zombieTemplateMale">
+            <property name="HasRagdoll" value="false"/>  <!-- V3.5 は倒れると必ずラグドールになる（EModelBase.OnDeath）。倒れる動きの始まりで墨散りを出すため、妖怪は動きで倒れる -->
             <property name="UserSpawnType" value="Menu"/>
             <property name="Tags" value="entity,zombie,walker,allbiome,wafuuZombie"/>
             <property name="Mesh" value="#@modfolder:Resources/WafuuEntities.unity3d?WafuuTanuki"/>
@@ -242,6 +248,7 @@
             ベース: zombieScreamer（叫びAI継承）
         -->
         <entity_class name="zombieWafuuHannya" extends="zombieTemplateMale">
+            <property name="HasRagdoll" value="false"/>  <!-- V3.5 は倒れると必ずラグドールになる（EModelBase.OnDeath）。倒れる動きの始まりで墨散りを出すため、妖怪は動きで倒れる -->
             <property name="UserSpawnType" value="Menu"/>
             <property name="Tags" value="entity,zombie,walker,allbiome,wafuuZombie"/>
             <property name="Mesh" value="#@modfolder:Resources/WafuuEntities.unity3d?WafuuHannya"/>
