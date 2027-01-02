@@ -1,6 +1,6 @@
 Key,File,Type,UsedInMainMenu,NoTranslate,english,japanese
 foodRawFish,items,Item,,,Raw Fish,生魚
-foodRawFish_desc,items,Item,,,"Raw fish. Cook it for a nourishing meal. Don't eat it raw.","生の魚。調理すれば栄養ある食事に。生食は危険。"
+foodRawFish_desc,items,Item,,,"Raw fish. Cook it for a nourishing meal. Don't eat it raw.","生の魚。火を通せば栄養のある食事になる。生で食べると腹を壊す。"
 seasoningMaster,items,Item,,,Seasoning,調味料
 foodMirin,items,Item,,,Mirin,みりん
 foodMirin_desc,items,Item,,,"Sweet rice wine used for cooking. Essential for Japanese cuisine.","料理に使う甘い米酒。和食に欠かせない調味料。"
@@ -27,13 +27,13 @@ foodGreenOnion_desc,items,Item,,,"Adds flavor and color to soups and grilled dis
 foodRice,items,Item,,,Uncooked Rice,生米
 foodRice_desc,items,Item,,,"Raw rice grains. Cook to make steamed rice.","生の米。炊いて白飯にする。"
 foodMiso,items,Item,,,Miso Paste,味噌
-foodMiso_desc,items,Item,,,"Fermented soybean paste. The soul of miso soup.","大豆を発酵させた味噌。味噌汁の魂。"
+foodMiso_desc,items,Item,,,"Fermented soybean paste. The soul of miso soup.","大豆を発酵させた味噌。味噌汁に欠かせない。"
 foodDashi,items,Item,,,Dashi Stock,だし
 foodDashi_desc,items,Item,,,"Japanese soup stock made from fish. Base of all soups.","魚から取った出汁。汁物の基本。"
 foodFlour,items,Item,,,Wheat Flour,小麦粉
 foodFlour_desc,items,Item,,,"Ground wheat. Used for tempura batter, udon, and more.","小麦を挽いた粉。天ぷらの衣やうどんに。"
 foodPanko,items,Item,,,Panko Breadcrumbs,パン粉
-foodPanko_desc,items,Item,,,"Crispy breadcrumbs for deep frying. Makes perfect katsu.","揚げ物用のサクサクパン粉。カツに最適。"
+foodPanko_desc,items,Item,,,"Crispy breadcrumbs for deep frying. Makes perfect katsu.","揚げ物の衣にするパン粉。カツに向く。"
 cropSoybean,items,Item,,,Soybean,大豆
 cropSoybean_desc,items,Item,,,"Versatile legume. Used to make tofu, miso, and soy sauce.","万能な豆。豆腐・味噌・醤油の原料。"
 cropDaikon,items,Item,,,Daikon Radish,大根
@@ -43,7 +43,7 @@ cropHakusai_desc,items,Item,,,"Leafy vegetable for hot pots and pickles.","鍋�
 cropShiitake,items,Item,,,Shiitake Mushroom,しいたけ
 cropShiitake_desc,items,Item,,,"Aromatic mushroom with rich umami flavor.","豊かな旨味を持つ香り高いキノコ。"
 cropWasabi,items,Item,,,Wasabi,わさび
-cropWasabi_desc,items,Item,,,"Pungent green condiment. Rare and valuable.","辛味のある緑の薬味。希少で高価値。"
+cropWasabi_desc,items,Item,,,"Pungent green condiment. Rare and valuable.","辛味のある緑の薬味。採れる量が少なく、値が張る。"
 foodKoji,items,Item,,,Koji,麹
 foodKoji_desc,items,Item,,,"Fermentation starter made from rice. Key to miso, sake, and amazake.","米から作る発酵種。味噌・酒・甘酒の素。"
 foodAnko,items,Item,,,Red Bean Paste,あんこ
@@ -55,13 +55,13 @@ foodTeaLeaf_desc,items,Item,,,"Dried green tea leaves. Brew for a calming drink.
 foodSteamedRice,items,Item,,,Steamed Rice,白飯
 foodSteamedRice_desc,items,Item,,,"Freshly cooked rice. The foundation of Japanese meals.","炊きたてのご飯。和食の基本。"
 foodOnigiriUme,items,Item,,,Onigiri (Ume),おにぎり（梅）
-foodOnigiriUme_desc,items,Item,,,"Rice ball with pickled plum. Portable and resistant to spoilage.","梅干し入りのおにぎり。携帯性◎、腐りにくい。"
+foodOnigiriUme_desc,items,Item,,,"Rice ball with pickled plum. Portable and resistant to spoilage.","梅干し入りのおにぎり。持ち歩きやすく、傷みにくい。"
 foodOnigiriSake,items,Item,,,Onigiri (Salmon),おにぎり（鮭）
 foodOnigiriSake_desc,items,Item,,,"Rice ball with grilled salmon. A classic filling meal.","焼き鮭入りのおにぎり。定番のしっかりした食事。"
 foodOnigiriKonbu,items,Item,,,Onigiri (Kelp),おにぎり（昆布）
-foodOnigiriKonbu_desc,items,Item,,,"Rice ball with simmered kelp. Mildly hydrating.","昆布の佃煮入りおにぎり。ほんのり水分補給。"
+foodOnigiriKonbu_desc,items,Item,,,"Rice ball with simmered kelp. Mildly hydrating.","昆布の佃煮入りのおにぎり。水気も少し取れる。"
 foodMochi,items,Item,,,Mochi,餅
-foodMochi_desc,items,Item,,,"Pounded rice cake. Chewy and energy-packed.","つきたての餅。もちもちで活力満点。"
+foodMochi_desc,items,Item,,,"Pounded rice cake. Chewy and energy-packed.","つきたての餅。腹持ちがよく、力が出る。"
 foodMisoSoup,items,Item,,,Miso Soup,味噌汁
 foodMisoSoup_desc,items,Item,,,"Warm miso soup with tofu and green onion. Warms the soul.","豆腐とねぎの温かい味噌汁。心まで温まる。"
 foodTonjiru,items,Item,,,Tonjiru (Pork Miso Soup),豚汁
@@ -73,7 +73,7 @@ foodKenchinjiru_desc,items,Item,,,"Vegetable soup with daikon and shiitake. Fill
 foodGrilledSalmon,items,Item,,,Grilled Salmon,焼き鮭
 foodGrilledSalmon_desc,items,Item,,,"Salt-grilled salmon fillet. Simple but satisfying.","塩焼きの鮭。素朴だが満足感あり。"
 foodYakitori,items,Item,,,Yakitori,焼き鳥
-foodYakitori_desc,items,Item,,,"Grilled chicken skewers. Boosts fighting spirit.","鶏肉の串焼き。闘志が湧いてくる。"
+foodYakitori_desc,items,Item,,,"Grilled chicken skewers. Boosts fighting spirit.","鶏肉の串焼き。食べると闘志が湧く。"
 foodGrilledSanma,items,Item,,,Grilled Sanma,秋刀魚の塩焼き
 foodGrilledSanma_desc,items,Item,,,"Salt-grilled Pacific saury. A taste of autumn.","秋刀魚の塩焼き。秋の味覚。"
 foodTeriyaki,items,Item,,,Teriyaki Chicken,照り焼き鶏
@@ -87,39 +87,39 @@ foodChikuzenni_desc,items,Item,,,"Braised chicken and root vegetables. Rich umam
 foodNikabocha,items,Item,,,Simmered Kabocha,かぼちゃの煮物
 foodNikabocha_desc,items,Item,,,"Sweet simmered pumpkin. Gentle and nourishing.","甘く煮たかぼちゃ。優しくて滋養豊か。"
 foodTempura,items,Item,,,Tempura Platter,天ぷら盛り合わせ
-foodTempura_desc,items,Item,,,"Crispy deep-fried vegetables and fish. A stamina feast.","サクサクの野菜と魚の天ぷら。気力の御馳走。"
+foodTempura_desc,items,Item,,,"Crispy deep-fried vegetables and fish. A stamina feast.","揚げたての野菜と魚の天ぷら。力がみなぎるご馳走。"
 foodKaraage,items,Item,,,Karaage (Fried Chicken),唐揚げ
-foodKaraage_desc,items,Item,,,"Japanese-style fried chicken. Juicy and energizing.","和風揚げ鶏。肉汁豊かで元気が出る。"
+foodKaraage_desc,items,Item,,,"Japanese-style fried chicken. Juicy and energizing.","衣をつけて揚げた鶏肉。肉汁が多く、元気が出る。"
 foodTonkatsu,items,Item,,,Tonkatsu (Pork Cutlet),トンカツ
-foodTonkatsu_desc,items,Item,,,"Deep-fried breaded pork cutlet. Pure energy.","衣をつけて揚げた豚カツ。力全開。"
+foodTonkatsu_desc,items,Item,,,"Deep-fried breaded pork cutlet. Pure energy.","衣をつけて揚げた豚肉。力がつく。"
 foodCroquette,items,Item,,,Croquette,コロッケ
-foodCroquette_desc,items,Item,,,"Crispy potato and meat croquette. Comfort food.","サクサクの芋と肉のコロッケ。懐かしの味。"
+foodCroquette_desc,items,Item,,,"Crispy potato and meat croquette. Comfort food.","芋と挽き肉のコロッケ。懐かしい味。"
 foodKatsudon,items,Item,,,Katsudon,カツ丼
-foodKatsudon_desc,items,Item,,,"Pork cutlet bowl with egg. The champion's meal.","卵でとじたカツ丼。勝負飯。"
+foodKatsudon_desc,items,Item,,,"Pork cutlet bowl with egg. The champion's meal.","卵でとじたカツ丼。勝負の前の一杯。"
 foodOyakodon,items,Item,,,Oyakodon,親子丼
 foodOyakodon_desc,items,Item,,,"Chicken and egg rice bowl. Wholesome and healing.","鶏肉と卵の丼。体に優しく癒される。"
 foodGyudon,items,Item,,,Gyudon (Beef Bowl),牛丼
 foodGyudon_desc,items,Item,,,"Simmered beef over rice. Quick and powerful.","牛肉をご飯にのせた丼。手早く力が湧く。"
 foodTendon,items,Item,,,Tendon (Tempura Bowl),天丼
-foodTendon_desc,items,Item,,,"Tempura over rice with sweet sauce. Light on your feet.","甘だれの天ぷら丼。身軽になれる。"
+foodTendon_desc,items,Item,,,"Tempura over rice with sweet sauce. Light on your feet.","甘だれをかけた天ぷらの丼。食べると身のこなしが軽くなる。"
 foodKaisendon,items,Item,,,Kaisen-don (Seafood Bowl),海鮮丼
 foodKaisendon_desc,items,Item,,,"Fresh sashimi over rice. Sharpens the mind.","新鮮な刺身の丼。頭が冴える。"
 foodUdon,items,Item,,,Udon Noodles,うどん
 foodUdon_desc,items,Item,,,"Thick wheat noodles in hot broth. Warming and filling.","温かいだしの太い麺。体が温まりお腹も満足。"
 foodSoba,items,Item,,,Soba Noodles,そば
-foodSoba_desc,items,Item,,,"Buckwheat noodles in dashi broth. Light and swift.","だしのそば。軽やかで素早くなれる。"
+foodSoba_desc,items,Item,,,"Buckwheat noodles in dashi broth. Light and swift.","だしのかけそば。食べると足が速くなる。"
 foodRamen,items,Item,,,Ramen,ラーメン
-foodRamen_desc,items,Item,,,"Rich pork broth ramen with egg. The ultimate comfort.","濃厚豚骨ラーメン。究極の一杯。"
+foodRamen_desc,items,Item,,,"Rich pork broth ramen with egg. The ultimate comfort.","濃い豚骨のラーメン。腹にたまる一杯。"
 foodSomen,items,Item,,,Somen Noodles,そうめん
 foodSomen_desc,items,Item,,,"Cold thin noodles. Refreshing in the heat.","冷たい細麺。暑さを吹き飛ばす。"
 foodUmeboshi,items,Item,,,Pickled Plum,梅干し
 foodUmeboshi_desc,items,Item,,,"Sour pickled plum. Prevents illness and never spoils.","酸っぱい梅干し。病気予防に。腐らない。"
 foodTakuan,items,Item,,,Takuan (Pickled Daikon),たくあん
-foodTakuan_desc,items,Item,,,"Yellow pickled radish. Crunchy and preserved.","黄色い漬物大根。パリパリで保存が効く。"
+foodTakuan_desc,items,Item,,,"Yellow pickled radish. Crunchy and preserved.","大根の黄色い漬物。歯ごたえがよく、保存が利く。"
 foodHakusaiTsukemono,items,Item,,,Pickled Napa Cabbage,白菜の漬物
 foodHakusaiTsukemono_desc,items,Item,,,"Spicy pickled cabbage. Gives a slight edge in combat.","ピリ辛の白菜漬け。戦闘意欲がほんの少し上がる。"
 foodHimono,items,Item,,,Dried Fish,干物
-foodHimono_desc,items,Item,,,"Sun-dried salted fish. Preserved and nutritious.","天日干しの塩魚。保存が効き栄養豊富。"
+foodHimono_desc,items,Item,,,"Sun-dried salted fish. Preserved and nutritious.","天日で干した塩魚。保存が利き、栄養がある。"
 foodTsukudani,items,Item,,,Tsukudani (Simmered Preserves),佃煮
 foodTsukudani_desc,items,Item,,,"Fish simmered in soy and sugar. Stacks high, never spoils.","醤油と砂糖で煮た佃煮。大量に持てて腐らない。"
 drinkGreenTea,items,Item,,,Green Tea,緑茶
@@ -131,7 +131,7 @@ drinkAmazake_desc,items,Item,,,"Sweet fermented rice drink. Nourishing and warmi
 drinkNihonshu,items,Item,,,Nihonshu (Sake),日本酒
 drinkNihonshu_desc,items,Item,,,"Japanese rice wine. Emboldens the drinker but dulls defense.","日本酒。飲めば攻撃的になるが防御は甘くなる。"
 drinkShochu,items,Item,,,Shochu,焼酎
-drinkShochu_desc,items,Item,,,"Strong distilled spirit. Great power at the cost of awareness.","強い蒸留酒。大きな力を得るが注意力が落ちる。"
+drinkShochu_desc,items,Item,,,"Strong distilled spirit. Great power at the cost of awareness.","強い蒸留酒。大きな力が出るが、注意が散る。"
 foodDaifuku,items,Item,,,Daifuku,大福
 foodDaifuku_desc,items,Item,,,"Mochi stuffed with sweet bean paste. A rare treat.","あんこ入りの餅。貴重なご褒美。"
 foodMitarashiDango,items,Item,,,Mitarashi Dango,みたらし団子
@@ -207,21 +207,21 @@ meleeWpnWafuuKatana_desc,items,Item,,,"A curved single-edged sword. Fast slashin
 meleeWpnWafuuNaginata,items,Item,,,Naginata,薙刀
 meleeWpnWafuuNaginata_desc,items,Item,,,"A polearm with a curved blade. Wide sweeps knock back groups of enemies.","反った刃の長柄武器。広い薙ぎ払いで敵集団を押し返す。"
 meleeWpnWafuuTachi,items,Item,,,Tachi (Great Sword),太刀
-meleeWpnWafuuTachi_desc,items,Item,,,"A large battlefield sword worn edge-down. Devastating power with deep cuts.","刃を下にして佩く大型の刀。壊滅的な威力と深い斬り傷。"
+meleeWpnWafuuTachi_desc,items,Item,,,"A large battlefield sword worn edge-down. Devastating power with deep cuts.","刃を下にして腰に佩く大振りの刀。一撃が重く、深い傷を負わせる。"
 meleeWpnWafuuJumonjiYari,items,Item,,,Jumonji-yari (Cross Spear),十文字槍
 meleeWpnWafuuJumonjiYari_desc,items,Item,,,"A cross-bladed spear with maximum reach. Penetrates armor with ease.","十字の刃を持つ槍。最長の間合いで鎧を容易く貫く。"
 meleeWpnWafuuKanabo,items,Item,,,Kanabo (Iron Club),金棒
-meleeWpnWafuuKanabo_desc,items,Item,,,"A massive studded iron club. Shatters bones and walls alike. Slow but devastating.","鉄鋲の巨大棍棒。骨も壁も粉砕する。遅いが壊滅的。"
+meleeWpnWafuuKanabo_desc,items,Item,,,"A massive studded iron club. Shatters bones and walls alike. Slow but devastating.","鉄の鋲を打った太い棍棒。骨も壁も砕く。振りは遅いが一撃が重い。"
 meleeWpnWafuuKusarigama,items,Item,,,Kusarigama (Chain Sickle),鎖鎌
 meleeWpnWafuuKusarigama_desc,items,Item,,,"A sickle linked to a weighted chain. Fast attacks with bleeding and extended range.","分銅付き鎖と鎌。素早い攻撃と出血効果、広い間合い。"
 meleeWpnWafuuDemonBlade,items,Item,,,Youto (Demon Blade),妖刀
-meleeWpnWafuuDemonBlade_desc,items,Item,,,"A cursed blade that drinks the blood of its victims. The ultimate katana — drains life on hit.","犠牲者の血を啜る妖しい刀。最強の刀剣。斬撃時にHPを吸収。"
+meleeWpnWafuuDemonBlade_desc,items,Item,,,"A cursed blade that drinks the blood of its victims. The ultimate katana — drains life on hit.","斬った相手の血を吸う妖しい刀。刀の中で最も強い。斬るたびに HP を吸い取る。"
 gunBowWafuuWakyuu,items,Item,,,Wakyuu (Japanese Longbow),和弓
 gunBowWafuuWakyuu_desc,items,Item,,,"A tall asymmetric longbow. Powerful shots with long range but slow draw speed.","背丈ほどもある非対称の長弓。長射程で強力だが引きが遅い。"
 gunBowWafuuHankyuu,items,Item,,,Hankyuu (Short Bow),半弓
 gunBowWafuuHankyuu_desc,items,Item,,,"A compact short bow for rapid shooting. Less power but faster follow-up shots.","小振りな短弓。威力は控えめだが連射が速い。"
 gunRifleWafuuTanegashima,items,Item,,,Tanegashima (Matchlock),火縄銃
-gunRifleWafuuTanegashima_desc,items,Item,,,"An ancient matchlock firearm. Devastating single shot but painfully slow reload.","古式の火縄銃。壊滅的な一発だが装填が極めて遅い。"
+gunRifleWafuuTanegashima_desc,items,Item,,,"An ancient matchlock firearm. Devastating single shot but painfully slow reload.","古い火縄銃。一発の威力は大きいが、弾込めがとても遅い。"
 ammoArrowWafuuTake,items,Item,,,Bamboo Arrow,竹矢
 ammoArrowWafuuTake_desc,items,Item,,,"A simple arrow with a bamboo shaft. Basic but reliable.","竹製の素朴な矢。基本だが確実。"
 ammoArrowWafuuHi,items,Item,,,Fire Arrow,火矢
@@ -251,7 +251,7 @@ armorWafuuShinobiHelmet_desc,items,Item,,,"A dark hood that conceals the face. R
 armorWafuuShinobiChest,items,Item,,,Shinobi Shozoku (Outfit),忍装束
 armorWafuuShinobiChest_desc,items,Item,,,"Dark fitted clothing for stealth operations. Light but quiet.","隠密行動用の暗色の衣服。軽くて忍び足に向く。"
 armorWafuuShinobiGloves,items,Item,,,Shinobi Tekko (Hand Guards),忍手甲
-armorWafuuShinobiGloves_desc,items,Item,,,"Thin padded gloves for silent movement.","音を立てぬ薄い手当て。"
+armorWafuuShinobiGloves_desc,items,Item,,,"Thin padded gloves for silent movement.","音を立てない薄い手甲。"
 armorWafuuShinobiLegs,items,Item,,,Shinobi Kyahan (Leg Wraps),忍脚絆
 armorWafuuShinobiLegs_desc,items,Item,,,"Wrapped leg coverings for swift and silent movement.","素早く静かに動くための巻き脚絆。"
 armorWafuuTaishoHelmet,items,Item,,,Taisho Kabuto (Grand Helmet),大将兜
@@ -283,7 +283,7 @@ wafuuIshigaki_desc,blocks,Block,,,"Castle-style stone wall. Very durable. Stacks
 wafuuNamakokabe,blocks,Block,,,Namako Wall,なまこ壁
 wafuuNamakokabe_desc,blocks,Block,,,"Tile-patterned wall with raised mortar joints. Distinctive and strong.","格子模様の目地が浮き出た壁。独特で丈夫。"
 wafuuTatami,blocks,Block,,,Tatami (Straw Mat Floor),畳
-wafuuTatami_desc,blocks,Block,,,"Traditional straw mat flooring. The soul of a Japanese room.","伝統的な畳の床。和室の心。"
+wafuuTatami_desc,blocks,Block,,,"Traditional straw mat flooring. The soul of a Japanese room.","伝統的な畳の床。和室の要。"
 wafuuItabari,blocks,Block,,,Itabari (Wood Floor),板張り
 wafuuItabari_desc,blocks,Block,,,"Wooden plank flooring. Sturdy and warm.","木の板張りの床。頑丈で温かみがある。"
 wafuuIshidatami,blocks,Block,,,Ishidatami (Stone Pavement),石畳
@@ -351,13 +351,13 @@ wafuuCastleGate_desc,blocks,Block,,,"A massive reinforced gate fit for a castle.
 wafuuYazama,blocks,Block,,,Yazama (Arrow Slit Wall),矢狭間
 wafuuYazama_desc,blocks,Block,,,"A fortified wall with narrow slits for shooting through.","射撃用の細い狭間が付いた防壁。"
 thrownWafuuShuriken,items,Item,,,Shuriken,手裏剣
-thrownWafuuShuriken_desc,items,Item,,,"A forged iron throwing star. Light and lethal — aim for the head.","鍛鉄製の投げ星。軽量で即死級。頭部を狙え。"
+thrownWafuuShuriken_desc,items,Item,,,"A forged iron throwing star. Light and lethal — aim for the head.","鍛えた鉄の投げ星。軽く、頭に当たれば一撃で倒せる。"
 thrownWafuuKunai,items,Item,,,Kunai,くない
-thrownWafuuKunai_desc,items,Item,,,"A weighted throwing blade used by shinobi. Causes bleeding on impact.","忍が使う重心配分された投擲刃。命中時に出血を引き起こす。"
+thrownWafuuKunai_desc,items,Item,,,"A weighted throwing blade used by shinobi. Causes bleeding on impact.","忍が使う投げ刃。重さの釣り合いがよく、当たると出血させる。"
 thrownWafuuSmokeBomb,items,Item,,,Smoke Bomb,煙玉
 thrownWafuuSmokeBomb_desc,items,Item,,,"A black powder ball that erupts into thick smoke. Obscures vision and disrupts zombie senses. (Aggro reset requires advanced modification.)","黒色火薬製の煙幕弾。視界を遮断し亡者の感知を乱す。（敵意消去は上位改造が必要。）"
 resourceTamahagane,items,Item,,,Tamahagane (High-Carbon Steel),玉鋼
-resourceTamahagane_desc,items,Item,,,"High-carbon steel smelted in a traditional forge. The soul of a Japanese blade.","伝統的な炉で製錬した高炭素鋼。和刀の魂。"
+resourceTamahagane_desc,items,Item,,,"High-carbon steel smelted in a traditional forge. The soul of a Japanese blade.","伝統的な炉で砂鉄から作る上質な鋼。和の刀に欠かせない。"
 resourceKatanaBlade,items,Item,,,Katana Blade (Unfinished),刀身（未完成）
 resourceKatanaBlade_desc,items,Item,,,"An unfinished blade forged from tamahagane. Requires expert finishing to become a weapon.","玉鋼から鍛えた未完成の刀身。熟練の仕上げが必要。"
 buffWafuuSmoke10,buffs,Buff,,,Smoke Screen,煙幕
@@ -371,8 +371,8 @@ loadingTipWafuuKusamusha,loadingscreen,Tip,,,"The Kusamusha wears rotting samura
 loadingTipWafuuIrori,loadingscreen,Tip,,,"The Irori (sunken hearth) unlocks advanced grilling recipes and provides excellent warmth during cold nights.","囲炉裏は上級の焼き料理の調理法を解放し、寒い夜に優れた暖を提供する。"
 loadingTipWafuuNaginata,loadingscreen,Tip,,,"The naginata has the longest melee reach. Use it to strike enemies before they can close the distance.","薙刀は近接武器で最長のリーチを持つ。敵が間合いを詰める前に叩け。"
 loadingTipWafuuKusarigama,loadingscreen,Tip,,,"The kusarigama combines a sickle and chain. Its attacks can stun enemies, opening them up for a killing blow.","鎖鎌は鎌と鎖を組み合わせた武器。攻撃で敵を怯ませ、止めの一撃を叩き込め。"
-loadingTipWafuuTanegashima,loadingscreen,Tip,,,"The tanegashima musket packs devastating single-shot damage but reloads slowly. Make every shot count.","種子島銃は一撃の威力が凄まじいが装填が遅い。一発一発を大切にせよ。"
-loadingTipWafuuShuriken,loadingscreen,Tip,,,"Shuriken and kunai are silent throwing weapons. Use them to thin out enemies before they detect you.","手裏剣とクナイは音の出ない投擲武器。敵に気づかれる前に数を減らせ。"
+loadingTipWafuuTanegashima,loadingscreen,Tip,,,"The tanegashima musket packs devastating single-shot damage but reloads slowly. Make every shot count.","火縄銃は一撃の威力が凄まじいが、弾込めが遅い。一発一発を大切にせよ。"
+loadingTipWafuuShuriken,loadingscreen,Tip,,,"Shuriken and kunai are silent throwing weapons. Use them to thin out enemies before they detect you.","手裏剣とくないは音の出ない投げ武器。気づかれる前に敵の数を減らせ。"
 loadingTipWafuuBokuto,loadingscreen,Tip,,,"The bokuto (wooden sword) is a humble training weapon, but it requires no rare materials. A reliable choice in the early days.","木刀は素朴な稽古用の武器だが、貴重な素材を必要としない。序盤の頼れる相棒。"
 loadingTipWafuuWakyuu,loadingscreen,Tip,,,"The wakyuu (Japanese longbow) is slow to draw but delivers powerful shots. Craft bamboo arrows for a steady supply.","和弓は引き絞るのに時間がかかるが、強力な一射を放つ。竹矢を量産して矢切れに備えよ。"
 loadingTipWafuuDokuYa,loadingscreen,Tip,,,"Poison arrows inflict damage over time. Effective against high-HP enemies like the Oni.","毒矢は継続的に体力を削る。鬼のような体力の高い敵に効果的。"
@@ -392,13 +392,13 @@ loadingTipWafuuOnryo,loadingscreen,Tip,,,"The Onryo is a ghostly zombie with ext
 loadingTipWafuuGaki,loadingscreen,Tip,,,"Gaki are emaciated hunger-demons that attack in swarms. They're weak individually but deadly in numbers.","餓鬼は痩せ細った飢えの鬼で群れで襲ってくる。一体は弱いが数が揃うと致命的。"
 loadingTipWafuuKappa,loadingscreen,Tip,,,"The Kappa lurks near water. It has high resistance to most damage but is vulnerable to fire.","河童は水辺に潜む。ほとんどの攻撃に強いが、炎には弱い。"
 loadingTipWafuuBakeTanuki,loadingscreen,Tip,,,"The Bake-Tanuki is a shapeshifting trickster. It may look harmless at first — stay vigilant.","化け狸は変化の術を使う妖怪。最初は無害に見えても油断するな。"
-loadingTipWafuuHannya,loadingscreen,Tip,,,"The Hannya screams to summon reinforcements, much like the Screamer zombie. Silence her quickly.","般若は叫び声で増援を呼ぶ。叫兵と同様、速やかに黙らせよ。"
+loadingTipWafuuHannya,loadingscreen,Tip,,,"The Hannya screams to summon reinforcements, much like the Screamer zombie. Silence her quickly.","般若は叫び声で仲間を呼ぶ。声を上げる前に黙らせよ。"
 loadingTipWafuuShoji,loadingscreen,Tip,,,"Shoji screens and fusuma doors are lightweight and easy to craft, but they offer little structural defense. Use them for interior walls.","障子や襖は軽くて作りやすいが防御力は低い。内壁として使え。"
 loadingTipWafuuIshigaki,loadingscreen,Tip,,,"Stone walls built in the ishigaki (castle stone) style are extremely durable. Ideal for your base's outer defenses.","石垣は城郭式の石積みで極めて頑丈。拠点の外壁に最適。"
 loadingTipWafuuKoji,loadingscreen,Tip,,,"Koji mold is essential for brewing sake, making miso, and crafting amazake. Cultivate it from rice.","麹は日本酒・味噌・甘酒の醸造に欠かせない。米から培養せよ。"
 loadingTipWafuuUmeboshi,loadingscreen,Tip,,,"Umeboshi (pickled plums) prevent infection and restore a small amount of stamina. A humble but vital survival food.","梅干しは感染を防ぎ、少量の体力を回復する。質素だが生存に欠かせない食料。"
 loadingTipWafuuTamahagane,loadingscreen,Tip,,,"Tamahagane is smelted from iron sand in a traditional forge. It's required for all high-tier Japanese weapons and armor.","玉鋼は砂鉄を伝統的な炉で製錬して得る。全ての上位和式武具に必要。"
-loadingTipWafuuBushido,loadingscreen,Tip,,,"The way of the warrior values courage in the face of death. In the apocalypse, every dawn is a battle — face it with resolve.","武士道は死に臨む勇気を尊ぶ。終末の世では毎朝が戦い——覚悟を持って迎えよ。"
+loadingTipWafuuBushido,loadingscreen,Tip,,,"The way of the warrior values courage in the face of death. In the apocalypse, every dawn is a battle — face it with resolve.","武士道は死に臨む覚悟を尊ぶ。荒れ果てた世では、毎朝が戦いの始まり。"
 loadingTipWafuuNinjutsu,loadingscreen,Tip,,,"A shinobi strikes from shadow and vanishes without a trace. Smoke bombs break line of sight, letting you escape or reposition.","忍は影から襲い、跡を残さず消える。煙玉で視線を断ち、逃走や位置取りに活かせ。"
 npcTraderJoel,entityclasses,Entity,,,Josuke the Merchant,商人 丈助
 npcTraderRekt,entityclasses,Entity,,,Rokubei the Merchant,商人 六兵衛
@@ -512,7 +512,7 @@ armorWafuuHannyaMask_desc,items,Item,,,"A wearable Hannya mask radiating an aura
 medWafuuKappaScroll,items,Item,,,Kappa Scroll,水遁の巻物
 medWafuuKappaScroll_desc,items,Item,,,"A mystical scroll infused with Kappa essence. Grants water breathing.","河童の力を込めた巻物。水中で呼吸できるようになる。"
 armorWafuuTanukiCloak,items,Item,,,Tanuki Cloak,化かし衣
-armorWafuuTanukiCloak_desc,items,Item,,,"A cloak woven from Bake-Tanuki fur. Muffles sound and enhances stealth.","化け狸の毛皮で織った外套。音を消し、隠密性を高める。"
+armorWafuuTanukiCloak_desc,items,Item,,,"A cloak woven from Bake-Tanuki fur. Muffles sound and enhances stealth.","藁の蓑に、化け狸の毛皮の襟を付けたもの。音を消し、気配を隠す。"
 buffWafuuSuiTon,buffs,Buff,,,Water Breathing,水遁の術
 buffWafuuSuiTon_desc,buffs,Buff,,,"Breathe freely underwater for 180 seconds.","180秒間、水中で自由に呼吸できる。"
 buffWafuuHannyaAura,buffs,Buff,,,Hannya Aura,般若の威圧
