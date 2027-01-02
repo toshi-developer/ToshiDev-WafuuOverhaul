@@ -157,4 +157,25 @@
         </entitygroup>
     </append>
 
+    <!-- ==================== 百鬼夜行の血月（この MOD の看板） ==================== -->
+    <!--
+        血月の群れ（feralHordeStageGS*）に妖怪を混ぜ、群れの2〜3割ほどを妖怪の行列にする（実測: 元の重みで GS54 が 48% と多すぎたため半分に）。
+        群れの強さ（GS の数）に合わせて、強い妖怪が後から加わる。
+    -->
+    <append xpath="/entitygroups/entitygroup[starts-with(@name,'feralHordeStageGS')]">
+        <e n="zombieWafuuGaki" p="2"/>
+        <e n="zombieWafuuKusamusha" p="1"/>
+    </append>
+    <append xpath="/entitygroups/entitygroup[starts-with(@name,'feralHordeStageGS') and number(substring-after(@name,'feralHordeStageGS')) &gt;= 30]">
+        <e n="zombieWafuuKappa" p="1"/>
+        <e n="zombieWafuuBakeTanuki" p="1"/>
+        <e n="zombieWafuuOnryo" p="1"/>
+    </append>
+    <append xpath="/entitygroups/entitygroup[starts-with(@name,'feralHordeStageGS') and number(substring-after(@name,'feralHordeStageGS')) &gt;= 80]">
+        <e n="zombieWafuuHannya" p="1"/>
+    </append>
+    <append xpath="/entitygroups/entitygroup[starts-with(@name,'feralHordeStageGS') and number(substring-after(@name,'feralHordeStageGS')) &gt;= 150]">
+        <e n="zombieWafuuOni" p="0.5"/>
+    </append>
+
 </configs>

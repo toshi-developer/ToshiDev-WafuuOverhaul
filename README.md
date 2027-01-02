@@ -119,6 +119,12 @@
 
 **Toshi** ([toshi dev](https://toshidev.com))
 
+### クレジット
+
+- 食べ物のアイコン（かつ丼・醤油・みりん など13点）: イラスト のい（許可を得て同梱。MIT の対象外）
+- 妖怪の動き: [Mesh2Motion](https://github.com/Mesh2Motion/mesh2motion-app)（CC0）
+- 素材ごとの出どころ: [docs/asset-credits.md](docs/asset-credits.md)
+
 ## ライセンス
 
 MIT License

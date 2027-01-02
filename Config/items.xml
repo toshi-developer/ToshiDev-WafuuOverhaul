@@ -12,7 +12,7 @@
             <property name="Tags" value="food,raw"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFish"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="50"/>
@@ -91,30 +91,35 @@
         <!-- ==================== 調味料・基本素材（既存） ==================== -->
 
         <item name="foodMirin">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTokkuri"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodMirin_desc"/>
             <property name="CustomIcon" value="foodMirin"/>
         </item>
         <item name="foodSake">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTokkuri"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodSake_desc"/>
             <property name="CustomIcon" value="foodSake"/>
         </item>
         <item name="foodSoySauce">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTokkuri"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodSoySauce_desc"/>
             <property name="CustomIcon" value="foodSoySauce"/>
         </item>
         <item name="foodSalt">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldFukuro"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodSalt_desc"/>
             <property name="CustomIcon" value="foodSalt"/>
         </item>
         <item name="foodSaltBundle">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldFukuro"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="ItemTypeIcon" value="bundle"/>
             <property name="EconomicValue" value="100"/>
@@ -129,12 +134,14 @@
             </property>
         </item>
         <item name="foodSuger">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldFukuro"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodSuger_desc"/>
             <property name="CustomIcon" value="foodSuger"/>
         </item>
         <item name="foodSugerBundle">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldFukuro"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="ItemTypeIcon" value="bundle"/>
             <property name="EconomicValue" value="100"/>
@@ -149,30 +156,35 @@
             </property>
         </item>
         <item name="foodOil">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTokkuri"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodOil_desc"/>
             <property name="CustomIcon" value="foodOil"/>
         </item>
         <item name="foodVinegar">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTokkuri"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodVinegar_desc"/>
             <property name="CustomIcon" value="foodVinegar"/>
         </item>
         <item name="foodOnion">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldZaru"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodOnion_desc"/>
             <property name="CustomIcon" value="foodOnion"/>
         </item>
         <item name="foodGreenOnion">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldZaru"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodGreenOnion_desc"/>
             <property name="CustomIcon" value="foodGreenOnion"/>
         </item>
         <item name="foodRice">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldDonburi"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodRice_desc"/>
@@ -183,42 +195,49 @@
         <!-- ==================== 調味料・基本素材（新規） ==================== -->
 
         <item name="foodMiso">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="20"/>
             <property name="DescriptionKey" value="foodMiso_desc"/>
             <property name="CustomIcon" value="foodMiso"/>
         </item>
         <item name="foodDashi">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTokkuri"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="20"/>
             <property name="DescriptionKey" value="foodDashi_desc"/>
             <property name="CustomIcon" value="foodDashi"/>
         </item>
         <item name="foodFlour">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldFukuro"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodFlour_desc"/>
             <property name="CustomIcon" value="foodFlour"/>
         </item>
         <item name="foodPanko">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldFukuro"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodPanko_desc"/>
             <property name="CustomIcon" value="foodPanko"/>
         </item>
         <item name="foodKoji">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldFukuro"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="20"/>
             <property name="DescriptionKey" value="foodKoji_desc"/>
             <property name="CustomIcon" value="foodKoji"/>
         </item>
         <item name="foodAnko">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="20"/>
             <property name="DescriptionKey" value="foodAnko_desc"/>
             <property name="CustomIcon" value="foodAnko"/>
         </item>
         <item name="foodTofu">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="Stacknumber" value="50"/>
             <property name="EconomicValue" value="20"/>
@@ -226,6 +245,7 @@
             <property name="CustomIcon" value="foodTofu"/>
         </item>
         <item name="foodTeaLeaf">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldFukuro"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="foodTeaLeaf_desc"/>
@@ -236,30 +256,35 @@
         <!-- ==================== 農作物（新規） ==================== -->
 
         <item name="cropSoybean">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldFukuro"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="cropSoybean_desc"/>
             <property name="CustomIcon" value="cropSoybean"/>
         </item>
         <item name="cropDaikon">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldZaru"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="cropDaikon_desc"/>
             <property name="CustomIcon" value="cropDaikon"/>
         </item>
         <item name="cropHakusai">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldZaru"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="cropHakusai_desc"/>
             <property name="CustomIcon" value="cropHakusai"/>
         </item>
         <item name="cropShiitake">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldZaru"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="EconomicValue" value="15"/>
             <property name="DescriptionKey" value="cropShiitake_desc"/>
             <property name="CustomIcon" value="cropShiitake"/>
         </item>
         <item name="cropWasabi">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldZaru"/>
             <property name="Extends" value="seasoningMaster"/>
             <property name="Stacknumber" value="50"/>
             <property name="EconomicValue" value="50"/>
@@ -271,6 +296,7 @@
         <!-- ==================== 主食 (T1) ==================== -->
 
         <item name="foodSteamedRice">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldDonburi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="50"/>
             <property name="DescriptionKey" value="foodSteamedRice_desc"/>
@@ -281,6 +307,7 @@
             </effect_group>
         </item>
         <item name="foodOnigiriUme">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTakekawa"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="60"/>
             <property name="DescriptionKey" value="foodOnigiriUme_desc"/>
@@ -292,6 +319,7 @@
             </effect_group>
         </item>
         <item name="foodOnigiriSake">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTakekawa"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="60"/>
             <property name="DescriptionKey" value="foodOnigiriSake_desc"/>
@@ -302,6 +330,7 @@
             </effect_group>
         </item>
         <item name="foodOnigiriKonbu">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTakekawa"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="60"/>
             <property name="DescriptionKey" value="foodOnigiriKonbu_desc"/>
@@ -313,6 +342,7 @@
             </effect_group>
         </item>
         <item name="foodMochi">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTakekawa"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="70"/>
             <property name="DescriptionKey" value="foodMochi_desc"/>
@@ -328,6 +358,7 @@
         <!-- ==================== 汁物 (T1-T2) ==================== -->
 
         <item name="foodMisoSoup">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldWan"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="80"/>
             <property name="DescriptionKey" value="foodMisoSoup_desc"/>
@@ -340,6 +371,7 @@
             </effect_group>
         </item>
         <item name="foodTonjiru">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldWan"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="120"/>
             <property name="DescriptionKey" value="foodTonjiru_desc"/>
@@ -352,6 +384,7 @@
             </effect_group>
         </item>
         <item name="foodSumashijiru">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldWan"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="60"/>
             <property name="DescriptionKey" value="foodSumashijiru_desc"/>
@@ -363,6 +396,7 @@
             </effect_group>
         </item>
         <item name="foodKenchinjiru">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldWan"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="100"/>
             <property name="DescriptionKey" value="foodKenchinjiru_desc"/>
@@ -379,6 +413,7 @@
         <!-- ==================== 焼き物 (T1-T2) ==================== -->
 
         <item name="foodGrilledSalmon">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFish"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="80"/>
             <property name="DescriptionKey" value="foodGrilledSalmon_desc"/>
@@ -389,6 +424,7 @@
             </effect_group>
         </item>
         <item name="foodYakitori">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFried"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="80"/>
             <property name="DescriptionKey" value="foodYakitori_desc"/>
@@ -400,6 +436,7 @@
             </effect_group>
         </item>
         <item name="foodGrilledSanma">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFish"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="80"/>
             <property name="DescriptionKey" value="foodGrilledSanma_desc"/>
@@ -411,6 +448,7 @@
             </effect_group>
         </item>
         <item name="foodTeriyaki">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFried"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="120"/>
             <property name="DescriptionKey" value="foodTeriyaki_desc"/>
@@ -426,6 +464,7 @@
         <!-- ==================== 煮物 (T2) ==================== -->
 
         <item name="foodNikujaga">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="150"/>
             <property name="DescriptionKey" value="foodNikujaga_desc"/>
@@ -438,6 +477,7 @@
             </effect_group>
         </item>
         <item name="foodOden">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldOdennabe"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="150"/>
             <property name="DescriptionKey" value="foodOden_desc"/>
@@ -451,6 +491,7 @@
             </effect_group>
         </item>
         <item name="foodChikuzenni">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="150"/>
             <property name="DescriptionKey" value="foodChikuzenni_desc"/>
@@ -464,6 +505,7 @@
             </effect_group>
         </item>
         <item name="foodNikabocha">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="100"/>
             <property name="DescriptionKey" value="foodNikabocha_desc"/>
@@ -480,6 +522,7 @@
         <!-- ==================== 揚げ物 (T2-T3) ==================== -->
 
         <item name="foodTempura">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFried"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="200"/>
             <property name="DescriptionKey" value="foodTempura_desc"/>
@@ -491,6 +534,7 @@
             </effect_group>
         </item>
         <item name="foodKaraage">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFried"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="180"/>
             <property name="DescriptionKey" value="foodKaraage_desc"/>
@@ -503,6 +547,7 @@
             </effect_group>
         </item>
         <item name="foodTonkatsu">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFried"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="200"/>
             <property name="DescriptionKey" value="foodTonkatsu_desc"/>
@@ -514,6 +559,7 @@
             </effect_group>
         </item>
         <item name="foodCroquette">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFried"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="180"/>
             <property name="DescriptionKey" value="foodCroquette_desc"/>
@@ -529,6 +575,7 @@
         <!-- ==================== 丼もの (T3) ==================== -->
 
         <item name="foodKatsudon">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldDonburi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="400"/>
             <property name="DescriptionKey" value="foodKatsudon_desc"/>
@@ -541,6 +588,7 @@
             </effect_group>
         </item>
         <item name="foodOyakodon">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldDonburi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="350"/>
             <property name="DescriptionKey" value="foodOyakodon_desc"/>
@@ -553,6 +601,7 @@
             </effect_group>
         </item>
         <item name="foodGyudon">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldDonburi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="350"/>
             <property name="DescriptionKey" value="foodGyudon_desc"/>
@@ -565,6 +614,7 @@
             </effect_group>
         </item>
         <item name="foodTendon">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldDonburi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="350"/>
             <property name="DescriptionKey" value="foodTendon_desc"/>
@@ -577,6 +627,7 @@
             </effect_group>
         </item>
         <item name="foodKaisendon">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldDonburi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="400"/>
             <property name="DescriptionKey" value="foodKaisendon_desc"/>
@@ -593,6 +644,7 @@
         <!-- ==================== 麺類 (T2-T3) ==================== -->
 
         <item name="foodUdon">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldUdon"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="150"/>
             <property name="DescriptionKey" value="foodUdon_desc"/>
@@ -605,6 +657,7 @@
             </effect_group>
         </item>
         <item name="foodSoba">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSoba"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="150"/>
             <property name="DescriptionKey" value="foodSoba_desc"/>
@@ -617,6 +670,7 @@
             </effect_group>
         </item>
         <item name="foodRamen">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldRamen"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="250"/>
             <property name="DescriptionKey" value="foodRamen_desc"/>
@@ -629,6 +683,7 @@
             </effect_group>
         </item>
         <item name="foodSomen">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldUdon"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="100"/>
             <property name="DescriptionKey" value="foodSomen_desc"/>
@@ -645,6 +700,7 @@
         <!-- ==================== 保存食 ==================== -->
 
         <item name="foodUmeboshi">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="Stacknumber" value="50"/>
             <property name="EconomicValue" value="30"/>
@@ -657,6 +713,7 @@
             </effect_group>
         </item>
         <item name="foodTakuan">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="Stacknumber" value="50"/>
             <property name="EconomicValue" value="30"/>
@@ -668,6 +725,7 @@
             </effect_group>
         </item>
         <item name="foodHakusaiTsukemono">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="Stacknumber" value="50"/>
             <property name="EconomicValue" value="30"/>
@@ -680,6 +738,7 @@
             </effect_group>
         </item>
         <item name="foodHimono">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFish"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="Stacknumber" value="25"/>
             <property name="EconomicValue" value="60"/>
@@ -691,6 +750,7 @@
             </effect_group>
         </item>
         <item name="foodTsukudani">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKobachi"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="Stacknumber" value="250"/>
             <property name="EconomicValue" value="40"/>
@@ -706,6 +766,7 @@
         <!-- ==================== 飲料 ==================== -->
 
         <item name="drinkGreenTea">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldYunomi"/>
             <property name="Extends" value="wafuuDrinkMaster"/>
             <property name="EconomicValue" value="40"/>
             <property name="DescriptionKey" value="drinkGreenTea_desc"/>
@@ -717,6 +778,7 @@
             </effect_group>
         </item>
         <item name="drinkMugicha">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldYunomi"/>
             <property name="Extends" value="wafuuDrinkMaster"/>
             <property name="EconomicValue" value="30"/>
             <property name="DescriptionKey" value="drinkMugicha_desc"/>
@@ -727,6 +789,7 @@
             </effect_group>
         </item>
         <item name="drinkAmazake">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldYunomi"/>
             <property name="Extends" value="wafuuDrinkMaster"/>
             <property name="EconomicValue" value="60"/>
             <property name="DescriptionKey" value="drinkAmazake_desc"/>
@@ -739,6 +802,7 @@
             </effect_group>
         </item>
         <item name="drinkNihonshu">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTokkuri"/>
             <property name="Extends" value="wafuuDrinkMaster"/>
             <property name="EconomicValue" value="80"/>
             <property name="DescriptionKey" value="drinkNihonshu_desc"/>
@@ -749,6 +813,7 @@
             </effect_group>
         </item>
         <item name="drinkShochu">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTokkuri"/>
             <property name="Extends" value="wafuuDrinkMaster"/>
             <property name="EconomicValue" value="100"/>
             <property name="DescriptionKey" value="drinkShochu_desc"/>
@@ -763,6 +828,7 @@
         <!-- ==================== 甘味 ==================== -->
 
         <item name="foodDaifuku">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTakekawa"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="80"/>
             <property name="DescriptionKey" value="foodDaifuku_desc"/>
@@ -773,6 +839,7 @@
             </effect_group>
         </item>
         <item name="foodMitarashiDango">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldSaraFried"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="EconomicValue" value="60"/>
             <property name="DescriptionKey" value="foodMitarashiDango_desc"/>
@@ -784,6 +851,7 @@
             </effect_group>
         </item>
         <item name="foodYokan">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTakekawa"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="Stacknumber" value="25"/>
             <property name="EconomicValue" value="70"/>
@@ -795,6 +863,7 @@
             </effect_group>
         </item>
         <item name="foodSenbei">
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTakekawa"/>
             <property name="Extends" value="wafuuFoodMaster"/>
             <property name="Stacknumber" value="250"/>
             <property name="EconomicValue" value="30"/>
@@ -821,6 +890,8 @@
                        param1="CustomIcon,DescriptionKey,Group"/>
             <property name="CustomIcon" value="meleeWpnWafuuBokuto"/>
             <property name="DescriptionKey" value="meleeWpnWafuuBokuto_desc"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuBokuto"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="Tags" value="blunt,club,melee,grunting,light,longShaft,perkFlurryOfStrength,weapon,meleeWeapon,attStrength,perkPummelPete,canHaveCosmetic,clubSkill,wafuuWeapon"/>
             <property name="Group" value="Ammo/Weapons,Melee Weapons"/>
             <property name="EconomicValue" value="250"/>
@@ -839,6 +910,15 @@
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="perkPummelPete"/>
                 <passive_effect name="ModSlots" operation="base_set" value="1,1,2,2,3,3" tier="1,2,3,4,5,6"/>
             </effect_group>
+        <effect_group name="meleeWpnWafuuBokuto_fromParent"><!-- Extends は effect_group を受け継がないので、親（meleeWpnClubT0WoodenClub）にあってこの品に無い値をそのまま写す -->
+            <passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
+            <passive_effect name="ModPowerBonus" operation="base_add" value="300" tags="EconomicValue"/>
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.5" tags="earth"/>
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.5" tags="stone"/>
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.5" tags="metal"/>
+            <passive_effect name="HarvestCount" operation="base_add" value="-.75" tags="allToolsHarvest"/>
+            <passive_effect name="HarvestCount" operation="base_add" value="-.75" tags="oreWoodHarvest"/>
+        </effect_group>
         </item>
 
         <!-- 竹槍: T1 槍。リーチ長・低威力 -->
@@ -846,6 +926,8 @@
         <item name="meleeWpnWafuuTakeyari">
             <property name="Extends" value="meleeWpnSpearT0StoneSpear"
                        param1="CustomIcon,DescriptionKey,Group"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuTakeyariSpear"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="CustomIcon" value="meleeWpnWafuuTakeyari"/>
             <property name="DescriptionKey" value="meleeWpnWafuuTakeyari_desc"/>
             <property name="Tags" value="melee,grunting,medium,weapon,meleeWeapon,longShaft,attPerception,perkJavelinMaster,perkFlurryOfPerception,canHaveCosmetic,spearSkill,wafuuWeapon"/>
@@ -878,6 +960,8 @@
                        param1="CustomIcon,DescriptionKey"/>
             <property name="CustomIcon" value="meleeWpnWafuuKatana"/>
             <property name="DescriptionKey" value="meleeWpnWafuuKatana_desc"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuKatana"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="Tags" value="machete,melee,grunting,light,longShaft,perkFlurryOfAgility,weapon,meleeWeapon,attAgility,perkDeepCuts,canHaveCosmetic,bladeSkill,wafuuWeapon"/>
             <property name="EconomicValue" value="1200"/>
             <property name="TraderStageTemplate" value="baseTier2"/>
@@ -897,8 +981,16 @@
                 <passive_effect name="ModSlots" operation="base_set" value="3,3,3,4,4,4" tier="1,2,3,4,5,6"/>
                 <passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
                 <!-- 出血付与: 15%の確率 -->
-                <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffCutBleeding" chance=".15"/>
+                <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryBleeding" chance=".15"/>
             </effect_group>
+        <effect_group name="meleeWpnWafuuKatana_fromParent"><!-- Extends は effect_group を受け継がないので、親（meleeWpnBladeT3Machete）にあってこの品に無い値をそのまま写す -->
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="earth"/>
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="stone"/>
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="metal"/>
+            <passive_effect name="HarvestCount" operation="base_set" value="1" tags="butcherHarvest"/>
+            <passive_effect name="DismemberChance" operation="base_add" value="1"/>
+            <passive_effect name="DamageBonus" operation="base_add" value="4"/>
+        </effect_group>
         </item>
 
         <!-- 薙刀: T2 長柄武器。広範囲・ノックバック -->
@@ -906,6 +998,8 @@
         <item name="meleeWpnWafuuNaginata">
             <property name="Extends" value="meleeWpnSpearT1IronSpear"
                        param1="CustomIcon,DescriptionKey"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuNaginata"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="CustomIcon" value="meleeWpnWafuuNaginata"/>
             <property name="DescriptionKey" value="meleeWpnWafuuNaginata_desc"/>
             <property name="Tags" value="melee,grunting,medium,weapon,meleeWeapon,longShaft,attPerception,perkJavelinMaster,perkFlurryOfPerception,canHaveCosmetic,spearSkill,wafuuWeapon"/>
@@ -930,6 +1024,14 @@
                 <!-- 薙刀の長柄ボーナス: スタミナ消費軽減 -->
                 <passive_effect name="StaminaLoss" operation="perc_add" value="-.15"/>
             </effect_group>
+        <effect_group name="meleeWpnWafuuNaginata_fromParent"><!-- Extends は effect_group を受け継がないので、親（meleeWpnSpearT1IronSpear）にあってこの品に無い値をそのまま写す -->
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="wood"/>
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.9" tags="stone"/>
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.9" tags="metal"/>
+            <passive_effect name="HarvestCount" operation="base_add" value="-.75" tags="allToolsHarvest"/>
+            <passive_effect name="HarvestCount" operation="base_add" value="-.75" tags="oreWoodHarvest"/>
+            <passive_effect name="BlockPenetrationFactor" operation="base_set" value="10000" tags="perkJavelinMaster"/>
+        </effect_group>
         </item>
 
         <!-- ==================== T3 近接武器 ==================== -->
@@ -941,6 +1043,8 @@
                        param1="CustomIcon,DescriptionKey"/>
             <property name="CustomIcon" value="meleeWpnWafuuTachi"/>
             <property name="DescriptionKey" value="meleeWpnWafuuTachi_desc"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuTachi"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="Tags" value="machete,melee,grunting,light,longShaft,perkFlurryOfAgility,weapon,meleeWeapon,attAgility,perkDeepCuts,canHaveCosmetic,bladeSkill,wafuuWeapon"/>
             <property name="EconomicValue" value="1800"/>
             <property name="TraderStageTemplate" value="baseTier3"/>
@@ -960,8 +1064,16 @@
                 <passive_effect name="ModSlots" operation="base_set" value="3,3,4,4,4,4" tier="1,2,3,4,5,6"/>
                 <passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
                 <!-- 出血付与: 25%の確率 -->
-                <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffCutBleeding" chance=".25"/>
+                <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryBleeding" chance=".25"/>
             </effect_group>
+        <effect_group name="meleeWpnWafuuTachi_fromParent"><!-- Extends は effect_group を受け継がないので、親（meleeWpnBladeT3Machete）にあってこの品に無い値をそのまま写す -->
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="earth"/>
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="stone"/>
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="metal"/>
+            <passive_effect name="HarvestCount" operation="base_set" value="1" tags="butcherHarvest"/>
+            <passive_effect name="DismemberChance" operation="base_add" value="1"/>
+            <passive_effect name="DamageBonus" operation="base_add" value="4"/>
+        </effect_group>
         </item>
 
         <!-- 十文字槍: T3 長柄武器。リーチ最長・貫通 -->
@@ -969,6 +1081,8 @@
         <item name="meleeWpnWafuuJumonjiYari">
             <property name="Extends" value="meleeWpnSpearT3SteelSpear"
                        param1="CustomIcon,DescriptionKey"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuJumonjiYari"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="CustomIcon" value="meleeWpnWafuuJumonjiYari"/>
             <property name="DescriptionKey" value="meleeWpnWafuuJumonjiYari_desc"/>
             <property name="Tags" value="melee,grunting,medium,weapon,meleeWeapon,longShaft,attPerception,perkJavelinMaster,perkFlurryOfPerception,canHaveCosmetic,spearSkill,wafuuWeapon"/>
@@ -992,6 +1106,14 @@
                 <!-- 高い防御貫通 -->
                 <passive_effect name="TargetArmor" operation="perc_add" value="-.6" tags="perkJavelinMaster"/>
             </effect_group>
+        <effect_group name="meleeWpnWafuuJumonjiYari_fromParent"><!-- Extends は effect_group を受け継がないので、親（meleeWpnSpearT3SteelSpear）にあってこの品に無い値をそのまま写す -->
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="wood"/>
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.9" tags="stone"/>
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.9" tags="metal"/>
+            <passive_effect name="HarvestCount" operation="base_add" value="-.75" tags="allToolsHarvest"/>
+            <passive_effect name="HarvestCount" operation="base_add" value="-.75" tags="oreWoodHarvest"/>
+            <passive_effect name="BlockPenetrationFactor" operation="base_set" value="10000" tags="perkJavelinMaster"/>
+        </effect_group>
         </item>
 
         <!-- 金棒: T3 重鈍器。最大威力・壁破壊ボーナス -->
@@ -1001,6 +1123,8 @@
                        param1="CustomIcon,DescriptionKey"/>
             <property name="CustomIcon" value="meleeWpnWafuuKanabo"/>
             <property name="DescriptionKey" value="meleeWpnWafuuKanabo_desc"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuKanabo"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="Tags" value="blunt,club,melee,grunting,light,longShaft,perkFlurryOfStrength,weapon,meleeWeapon,attStrength,perkPummelPete,canHaveCosmetic,clubSkill,wafuuWeapon"/>
             <property name="EconomicValue" value="2000"/>
             <property name="TraderStageTemplate" value="baseTier3"/>
@@ -1022,6 +1146,13 @@
                 <!-- 金棒の重量ボーナス: ブロックダメージ増加 -->
                 <passive_effect name="BlockDamage" operation="perc_add" value=".30"/>
             </effect_group>
+        <effect_group name="meleeWpnWafuuKanabo_fromParent"><!-- Extends は effect_group を受け継がないので、親（meleeWpnClubT3SteelClub）にあってこの品に無い値をそのまま写す -->
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.5" tags="earth"/>
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.5" tags="stone"/>
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.5" tags="metal"/>
+            <passive_effect name="HarvestCount" operation="base_add" value="-.75" tags="allToolsHarvest"/>
+            <passive_effect name="HarvestCount" operation="base_add" value="-.75" tags="oreWoodHarvest"/>
+        </effect_group>
         </item>
 
         <!-- 鎖鎌: T3 特殊武器。範囲攻撃・出血 -->
@@ -1031,6 +1162,8 @@
                        param1="CustomIcon,DescriptionKey"/>
             <property name="CustomIcon" value="meleeWpnWafuuKusarigama"/>
             <property name="DescriptionKey" value="meleeWpnWafuuKusarigama_desc"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuKusarigama"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="Tags" value="machete,melee,grunting,light,longShaft,perkFlurryOfAgility,weapon,meleeWeapon,attAgility,perkDeepCuts,canHaveCosmetic,bladeSkill,wafuuWeapon"/>
             <property name="EconomicValue" value="1600"/>
             <property name="TraderStageTemplate" value="baseTier3"/>
@@ -1050,8 +1183,16 @@
                 <passive_effect name="ModSlots" operation="base_set" value="2,3,3,3,4,4" tier="1,2,3,4,5,6"/>
                 <passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
                 <!-- 出血付与: 20%の確率 -->
-                <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffCutBleeding" chance=".20"/>
+                <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryBleeding" chance=".20"/>
             </effect_group>
+        <effect_group name="meleeWpnWafuuKusarigama_fromParent"><!-- Extends は effect_group を受け継がないので、親（meleeWpnBladeT3Machete）にあってこの品に無い値をそのまま写す -->
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="earth"/>
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="stone"/>
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="metal"/>
+            <passive_effect name="HarvestCount" operation="base_set" value="1" tags="butcherHarvest"/>
+            <passive_effect name="DismemberChance" operation="base_add" value="1"/>
+            <passive_effect name="DamageBonus" operation="base_add" value="4"/>
+        </effect_group>
         </item>
 
         <!-- ==================== T4 近接武器（レア） ==================== -->
@@ -1063,6 +1204,8 @@
                        param1="CustomIcon,DescriptionKey"/>
             <property name="CustomIcon" value="meleeWpnWafuuDemonBlade"/>
             <property name="DescriptionKey" value="meleeWpnWafuuDemonBlade_desc"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuDemonBlade"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="Tags" value="machete,melee,grunting,light,longShaft,perkFlurryOfAgility,weapon,meleeWeapon,attAgility,perkDeepCuts,canHaveCosmetic,bladeSkill,wafuuWeapon"/>
             <property name="EconomicValue" value="3500"/>
             <property name="TraderStageTemplate" value="baseTier3"/>
@@ -1082,10 +1225,18 @@
                 <passive_effect name="ModSlots" operation="base_set" value="4,4,4,4,4,4" tier="1,2,3,4,5,6"/>
                 <passive_effect name="ModPowerBonus" operation="perc_add" value=".15" tags="EntityDamage,BlockDamage"/>
                 <!-- 出血付与: 35%の確率 -->
-                <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffCutBleeding" chance=".35"/>
+                <triggered_effect trigger="onSelfPrimaryActionRayHit" action="AddBuff" target="other" buff="buffInjuryBleeding" chance=".35"/>
                 <!-- 妖刀特殊: ヒット時に自身のHPを微量吸収 -->
                 <triggered_effect trigger="onSelfPrimaryActionRayHit" action="ModifyCVar" target="self" cvar=".health" operation="add" value="2"/>
             </effect_group>
+        <effect_group name="meleeWpnWafuuDemonBlade_fromParent"><!-- Extends は effect_group を受け継がないので、親（meleeWpnBladeT3Machete）にあってこの品に無い値をそのまま写す -->
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="earth"/>
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="stone"/>
+            <passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="metal"/>
+            <passive_effect name="HarvestCount" operation="base_set" value="1" tags="butcherHarvest"/>
+            <passive_effect name="DismemberChance" operation="base_add" value="1"/>
+            <passive_effect name="DamageBonus" operation="base_add" value="4"/>
+        </effect_group>
         </item>
 
         <!-- ======================================================== -->
@@ -1099,6 +1250,8 @@
         <item name="gunBowWafuuWakyuu">
             <property name="Extends" value="gunBowT1WoodenBow"
                        param1="CustomIcon,DescriptionKey"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuWakyuu"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="CustomIcon" value="gunBowWafuuWakyuu"/>
             <property name="DescriptionKey" value="gunBowWafuuWakyuu_desc"/>
             <property name="Tags" value="weapon,ranged,bowDrawPenalty,archery,bow,attAgility,perkArchery,canHaveCosmetic,bowSkill,wafuuWeapon"/>
@@ -1116,6 +1269,25 @@
                 <passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
                 <passive_effect name="MaxRange" operation="base_set" value="30" tags="perkArchery"/>
             </effect_group>
+        <effect_group name="gunBowWafuuWakyuu_fromParent"><!-- Extends は effect_group を受け継がないので、親（gunBowT1WoodenBow）にあってこの品に無い値をそのまま写す -->
+            <passive_effect name="DamageFalloffRange" operation="base_set" value="25" tags="perkArchery"/>
+            <passive_effect name="MagazineSize" operation="base_set" value="1" tags="perkArchery"/>
+            <passive_effect name="SpreadDegreesVertical" operation="base_set" value="2.8" tags="perkArchery"/>
+            <passive_effect name="SpreadDegreesHorizontal" operation="base_set" value="2.8" tags="perkArchery"/>
+            <passive_effect name="SpreadMultiplierAiming" operation="base_set" value=".08" tags="perkArchery"/>
+            <passive_effect name="SpreadMultiplierCrouching" operation="base_set" value=".7" tags="perkArchery"/>
+            <passive_effect name="SpreadMultiplierWalking" operation="base_set" value="1.4" tags="perkArchery"/>
+            <passive_effect name="SpreadMultiplierRunning" operation="base_set" value="2.1" tags="perkArchery"/>
+            <passive_effect name="IncrementalSpreadMultiplier" operation="base_set" value="2" tags="perkArchery"/>
+            <passive_effect name="RoundsPerMinute" operation="base_set" value="75" tags="perkArchery,bowDrawPenalty"/>
+            <passive_effect name="ReloadSpeedMultiplier" operation="base_set" value=".9" tags="perkArchery"/>
+            <passive_effect name="BurstRoundCount" operation="base_set" value="1" tags="perkArchery"/>
+            <passive_effect name="KickDegreesVerticalMin" operation="base_set" value=".5" tags="perkArchery"/>
+            <passive_effect name="KickDegreesVerticalMax" operation="base_set" value=".5" tags="perkArchery"/>
+            <passive_effect name="KickDegreesHorizontalMin" operation="base_set" value="-.2" tags="perkArchery"/>
+            <passive_effect name="KickDegreesHorizontalMax" operation="base_set" value=".2" tags="perkArchery"/>
+            <passive_effect name="DamageBonus" operation="base_add" value="2"/>
+        </effect_group>
         </item>
 
         <!-- 半弓 (Hankyuu): T2 短弓。中威力・高連射 -->
@@ -1123,6 +1295,8 @@
         <item name="gunBowWafuuHankyuu">
             <property name="Extends" value="gunBowT1WoodenBow"
                        param1="CustomIcon,DescriptionKey"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHankyuu"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="CustomIcon" value="gunBowWafuuHankyuu"/>
             <property name="DescriptionKey" value="gunBowWafuuHankyuu_desc"/>
             <property name="Tags" value="weapon,ranged,bowDrawPenalty,archery,bow,attAgility,perkArchery,canHaveCosmetic,bowSkill,wafuuWeapon"/>
@@ -1140,6 +1314,25 @@
                 <passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
                 <passive_effect name="MaxRange" operation="base_set" value="22" tags="perkArchery"/>
             </effect_group>
+        <effect_group name="gunBowWafuuHankyuu_fromParent"><!-- Extends は effect_group を受け継がないので、親（gunBowT1WoodenBow）にあってこの品に無い値をそのまま写す -->
+            <passive_effect name="DamageFalloffRange" operation="base_set" value="25" tags="perkArchery"/>
+            <passive_effect name="MagazineSize" operation="base_set" value="1" tags="perkArchery"/>
+            <passive_effect name="SpreadDegreesVertical" operation="base_set" value="2.8" tags="perkArchery"/>
+            <passive_effect name="SpreadDegreesHorizontal" operation="base_set" value="2.8" tags="perkArchery"/>
+            <passive_effect name="SpreadMultiplierAiming" operation="base_set" value=".08" tags="perkArchery"/>
+            <passive_effect name="SpreadMultiplierCrouching" operation="base_set" value=".7" tags="perkArchery"/>
+            <passive_effect name="SpreadMultiplierWalking" operation="base_set" value="1.4" tags="perkArchery"/>
+            <passive_effect name="SpreadMultiplierRunning" operation="base_set" value="2.1" tags="perkArchery"/>
+            <passive_effect name="IncrementalSpreadMultiplier" operation="base_set" value="2" tags="perkArchery"/>
+            <passive_effect name="RoundsPerMinute" operation="base_set" value="75" tags="perkArchery,bowDrawPenalty"/>
+            <passive_effect name="ReloadSpeedMultiplier" operation="base_set" value=".9" tags="perkArchery"/>
+            <passive_effect name="BurstRoundCount" operation="base_set" value="1" tags="perkArchery"/>
+            <passive_effect name="KickDegreesVerticalMin" operation="base_set" value=".5" tags="perkArchery"/>
+            <passive_effect name="KickDegreesVerticalMax" operation="base_set" value=".5" tags="perkArchery"/>
+            <passive_effect name="KickDegreesHorizontalMin" operation="base_set" value="-.2" tags="perkArchery"/>
+            <passive_effect name="KickDegreesHorizontalMax" operation="base_set" value=".2" tags="perkArchery"/>
+            <passive_effect name="DamageBonus" operation="base_add" value="2"/>
+        </effect_group>
         </item>
 
         <!-- 火縄銃 (Tanegashima): T3 単発超高威力・リロード遅い -->
@@ -1147,6 +1340,8 @@
         <item name="gunRifleWafuuTanegashima">
             <property name="Extends" value="gunRifleT0PipeRifle"
                        param1="CustomIcon,DescriptionKey"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuTanegashima"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="CustomIcon" value="gunRifleWafuuTanegashima"/>
             <property name="DescriptionKey" value="gunRifleWafuuTanegashima_desc"/>
             <property name="Tags" value="weapon,ranged,holdBreathAiming,reloadPenalty,gun,attPerception,perkDeadEye,canHaveCosmetic,rifleSkill,wafuuWeapon"/>
@@ -1166,6 +1361,25 @@
                 <!-- リロードが非常に遅い -->
                 <passive_effect name="ReloadSpeedMultiplier" operation="perc_add" value="-.40" tags="perkDeadEye"/>
             </effect_group>
+        <effect_group name="gunRifleWafuuTanegashima_fromParent"><!-- Extends は effect_group を受け継がないので、親（gunRifleT0PipeRifle）にあってこの品に無い値をそのまま写す -->
+            <passive_effect name="DamageFalloffRange" operation="base_set" value="50" tags="perkDeadEye"/>
+            <passive_effect name="RoundsPerMinute" operation="base_set" value="120" tags="perkDeadEye"/>
+            <passive_effect name="BurstRoundCount" operation="base_set" value="1" tags="perkDeadEye"/>
+            <passive_effect name="MagazineSize" operation="base_set" value="1" tags="perkDeadEye"/>
+            <passive_effect name="SpreadDegreesVertical" operation="base_set" value="5.7" tags="perkDeadEye"/>
+            <passive_effect name="SpreadDegreesHorizontal" operation="base_set" value="5.7" tags="perkDeadEye"/>
+            <passive_effect name="SpreadMultiplierAiming" operation="base_set" value=".09" tags="perkDeadEye"/>
+            <passive_effect name="SpreadMultiplierCrouching" operation="base_set" value=".8" tags="perkDeadEye"/>
+            <passive_effect name="SpreadMultiplierWalking" operation="base_set" value="1.5" tags="perkDeadEye"/>
+            <passive_effect name="SpreadMultiplierRunning" operation="base_set" value="2" tags="perkDeadEye"/>
+            <passive_effect name="KickDegreesVerticalMin" operation="base_set" value=".5" tags="perkDeadEye"/>
+            <passive_effect name="KickDegreesVerticalMax" operation="base_set" value="2" tags="perkDeadEye"/>
+            <passive_effect name="KickDegreesHorizontalMin" operation="base_set" value="-.35" tags="perkDeadEye"/>
+            <passive_effect name="KickDegreesHorizontalMax" operation="base_set" value=".35" tags="perkDeadEye"/>
+            <passive_effect name="IncrementalSpreadMultiplier" operation="base_set" value="50" tags="perkDeadEye"/>
+            <passive_effect name="WeaponHandling" operation="base_set" value=".65" tags="perkDeadEye"/>
+            <passive_effect name="DamageModifier" operation="base_add" value="25" tags="head"/>
+        </effect_group>
         </item>
 
         <!-- ==================== 矢弾 ==================== -->
@@ -1196,8 +1410,17 @@
             <property name="DescriptionKey" value="ammoArrowWafuuDoku_desc"/>
             <property name="EconomicValue" value="18"/>
             <effect_group name="ammoArrowWafuuDoku">
-                <triggered_effect trigger="onProjectileImpact" action="AddBuff" target="other" buff="buffIll01" chance=".5"/>
+                <triggered_effect trigger="onProjectileImpact" action="AddBuff" target="other" buff="buffInjuryBleeding" chance=".5"/>
             </effect_group>
+        <effect_group name="ammoArrowWafuuDoku_fromParent"><!-- Extends は effect_group を受け継がないので、親（ammoArrowIron）にあってこの品に無い値をそのまま写す -->
+            <passive_effect name="EntityDamage" operation="base_set" value="38" tags="perkArchery"/>
+            <passive_effect name="BlockDamage" operation="base_set" value="3" tags="perkArchery"/>
+            <passive_effect name="BlockDamage" operation="base_add" value="100" tags="barrelExplosive"/>
+            <passive_effect name="TargetArmor" operation="perc_add" value="-.2"/>
+            <passive_effect name="DamageModifier" operation="perc_set" value=".1" tags="wood"/>
+            <passive_effect name="DamageModifier" operation="perc_set" value="0" tags="earth,cloth"/>
+            <passive_effect name="ProjectileVelocity" operation="base_set" value="50" tags="perkArchery"/>
+        </effect_group>
         </item>
 
         <!-- 破甲矢 (HakouYa): 防御貫通 -->
@@ -1237,6 +1460,13 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="200,400" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="lightArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuAshigaru"/>
+            <property name="TransformName" value="head"/>
+            <property name="Excludes" value=""/>
+            <property name="HairMaskType" value="Hat"/>
+            <property name="FacialHairMaskType" value="Full"/>
+        </property>
         </item>
 
         <item name="armorWafuuAshigaruChest">
@@ -1260,6 +1490,11 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="300,600" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="lightArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuAshigaru"/>
+            <property name="TransformName" value="body"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <item name="armorWafuuAshigaruGloves">
@@ -1283,6 +1518,11 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="150,300" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="lightArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuAshigaru"/>
+            <property name="TransformName" value="hands"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <item name="armorWafuuAshigaruLegs">
@@ -1308,6 +1548,11 @@
                 <!-- 足軽セットボーナス: 移動速度低下軽減 -->
                 <passive_effect name="RunSpeed" operation="perc_add" value=".03"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuAshigaru"/>
+            <property name="TransformName" value="feet"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <!-- ==================== 侍甲冑 (Samurai) — T2 中装 ==================== -->
@@ -1333,6 +1578,13 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="300,600" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="mediumArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuSamurai"/>
+            <property name="TransformName" value="head"/>
+            <property name="Excludes" value=""/>
+            <property name="HairMaskType" value="Hat"/>
+            <property name="FacialHairMaskType" value="Full"/>
+        </property>
         </item>
 
         <item name="armorWafuuSamuraiChest">
@@ -1358,6 +1610,11 @@
                 <!-- 侍セットボーナス: 近接ダメージ軽減 + 出血耐性 -->
                 <passive_effect name="BuffResistance" operation="base_add" value="0.05" tags="buffCutBleeding,buffInjuryBleedingTwo"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuSamurai"/>
+            <property name="TransformName" value="body"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <item name="armorWafuuSamuraiGloves">
@@ -1381,6 +1638,11 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="250,500" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="mediumArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuSamurai"/>
+            <property name="TransformName" value="hands"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <item name="armorWafuuSamuraiLegs">
@@ -1404,6 +1666,11 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="280,560" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="mediumArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuSamurai"/>
+            <property name="TransformName" value="feet"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <!-- ==================== 忍装束 (Shinobi) — T2 ステルス軽装 ==================== -->
@@ -1431,6 +1698,13 @@
                 <!-- 忍セットボーナス: ステルス + 移動速度↑ -->
                 <passive_effect name="RunSpeed" operation="perc_add" value=".02"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="@:Entities/Player/{sex}/Gear/Stealth/gear{sex}StealthPrefab.prefab"/>
+            <property name="TransformName" value="head"/>
+            <property name="Excludes" value=""/>
+            <property name="HairMaskType" value="None"/>
+            <property name="FacialHairMaskType" value="None"/>
+        </property>
         </item>
 
         <item name="armorWafuuShinobiChest">
@@ -1456,6 +1730,11 @@
                 <!-- 忍セットボーナス: ステルス強化 -->
                 <passive_effect name="NoiseMultiplier" operation="perc_add" value="-.10"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="@:Entities/Player/{sex}/Gear/Stealth/gear{sex}StealthPrefab.prefab"/>
+            <property name="TransformName" value="body"/>
+            <property name="Excludes" value="body"/>
+        </property>
         </item>
 
         <item name="armorWafuuShinobiGloves">
@@ -1479,6 +1758,11 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="150,300" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="lightArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="@:Entities/Player/{sex}/Gear/Stealth/gear{sex}StealthPrefab.prefab"/>
+            <property name="TransformName" value="hands"/>
+            <property name="Excludes" value="hands"/>
+        </property>
         </item>
 
         <item name="armorWafuuShinobiLegs">
@@ -1503,6 +1787,11 @@
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="lightArmorDeg"/>
                 <passive_effect name="RunSpeed" operation="perc_add" value=".03"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="@:Entities/Player/{sex}/Gear/Stealth/gear{sex}StealthPrefab.prefab"/>
+            <property name="TransformName" value="feet"/>
+            <property name="Excludes" value="feet"/>
+        </property>
         </item>
 
         <!-- ==================== 大将甲冑 (Taisho) — T3 重装 ==================== -->
@@ -1528,6 +1817,13 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="400,800" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="heavyArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuTaisho"/>
+            <property name="TransformName" value="head"/>
+            <property name="Excludes" value=""/>
+            <property name="HairMaskType" value="Hat"/>
+            <property name="FacialHairMaskType" value="Full"/>
+        </property>
         </item>
 
         <item name="armorWafuuTaishoChest">
@@ -1553,6 +1849,11 @@
                 <!-- 大将セットボーナス: 全ダメージ軽減 -->
                 <passive_effect name="PhysicalDamageResist" operation="base_add" value="5"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuTaisho"/>
+            <property name="TransformName" value="body"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <item name="armorWafuuTaishoGloves">
@@ -1576,6 +1877,11 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="350,700" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="heavyArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuTaisho"/>
+            <property name="TransformName" value="hands"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <item name="armorWafuuTaishoLegs">
@@ -1599,6 +1905,11 @@
                 <passive_effect name="DegradationMax" operation="base_set" value="400,800" tier="1,6"/>
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="heavyArmorDeg"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuTaisho"/>
+            <property name="TransformName" value="feet"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
 
@@ -1612,6 +1923,8 @@
         <item name="thrownWafuuShuriken">
             <property name="Extends" value="thrownDynamite"
                        param1="CustomIcon,DescriptionKey,Group"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuShuriken"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="CustomIcon" value="thrownWafuuShuriken"/>
             <property name="DescriptionKey" value="thrownWafuuShuriken_desc"/>
             <property name="Tags" value="weapon,ranged,thrown,attAgility,perkDeepCuts,wafuuWeapon,thrownWeapon"/>
@@ -1637,6 +1950,8 @@
         <item name="thrownWafuuKunai">
             <property name="Extends" value="thrownDynamite"
                        param1="CustomIcon,DescriptionKey,Group"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuKunai"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="CustomIcon" value="thrownWafuuKunai"/>
             <property name="DescriptionKey" value="thrownWafuuKunai_desc"/>
             <property name="Tags" value="weapon,ranged,thrown,attAgility,perkDeepCuts,wafuuWeapon,thrownWeapon"/>
@@ -1653,7 +1968,7 @@
                 <passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="perkDeepCuts"/>
                 <passive_effect name="ModSlots" operation="base_set" value="0"/>
                 <!-- 出血付与: 30%の確率 -->
-                <triggered_effect trigger="onProjectileImpact" action="AddBuff" target="other" buff="buffCutBleeding" chance=".30"/>
+                <triggered_effect trigger="onProjectileImpact" action="AddBuff" target="other" buff="buffInjuryBleeding" chance=".30"/>
             </effect_group>
         </item>
 
@@ -1662,6 +1977,8 @@
         <item name="thrownWafuuSmokeBomb">
             <property name="Extends" value="thrownDynamite"
                        param1="CustomIcon,DescriptionKey,Group"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuSmokeBomb"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="CustomIcon" value="thrownWafuuSmokeBomb"/>
             <property name="DescriptionKey" value="thrownWafuuSmokeBomb_desc"/>
             <property name="Tags" value="weapon,ranged,thrown,attAgility,wafuuWeapon,thrownWeapon,utility"/>
@@ -1691,7 +2008,7 @@
             <property name="Tags" value="resource,forge"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="singleMesh"/>
-            <property name="Meshfile" value="@:Other/Items/Resources/nuggetIronPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTamahagane"/>
             <property name="DropMeshfile" value="@:Other/Items/Resources/nuggetIronPrefab.prefab"/>
             <property name="Material" value="Miron"/>
             <property name="Stacknumber" value="500"/>
@@ -1709,7 +2026,7 @@
             <property name="Tags" value="resource,smithing"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="singleMesh"/>
-            <property name="Meshfile" value="@:Other/Items/Resources/nuggetIronPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKatanablade"/>
             <property name="DropMeshfile" value="@:Other/Items/Resources/nuggetIronPrefab.prefab"/>
             <property name="Material" value="Miron"/>
             <property name="Stacknumber" value="50"/>
@@ -1731,7 +2048,7 @@
             <property name="Tags" value="resource"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldYakuso"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="50"/>
@@ -1749,7 +2066,7 @@
             <property name="Tags" value="medical"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldYunomi"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="10"/>
@@ -1777,7 +2094,7 @@
             <property name="Tags" value="medical"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldGouki"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="10"/>
@@ -1807,7 +2124,7 @@
             <property name="Tags" value="medical"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldGouki"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="10"/>
@@ -1835,7 +2152,7 @@
             <property name="Tags" value="medical"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldOmamori"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="5"/>
@@ -1862,7 +2179,7 @@
             <property name="Tags" value="medical"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldGouki"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="15"/>
@@ -1893,7 +2210,7 @@
             <property name="Tags" value="resource"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTsuno"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="25"/>
@@ -1911,7 +2228,7 @@
             <property name="Tags" value="resource"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldTama"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="25"/>
@@ -1929,7 +2246,7 @@
             <property name="Tags" value="resource"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKappazara"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="25"/>
@@ -1947,7 +2264,7 @@
             <property name="Tags" value="resource"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldKegawa"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="25"/>
@@ -1965,7 +2282,7 @@
             <property name="Tags" value="resource"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldMen"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Morganic"/>
             <property name="Stacknumber" value="10"/>
@@ -1986,9 +2303,10 @@
         <!-- 鬼金棒: T4 上位金棒。鬼の角を使ったクラフト専用 -->
         <item name="meleeWpnWafuuOniKanabo">
             <property name="Tags" value="blunt,club,melee,grunting,light,longShaft,perkFlurryOfStrength,weapon,meleeWeapon,attStrength,perkPummelPete,canHaveCosmetic,clubSkill,wafuuWeapon"/>
-            <property name="HoldType" value="41"/>
+            <property name="HoldType" value="2"/>
             <property name="DisplayType" value="meleeClub"/>
-            <property name="Meshfile" value="@:Other/Items/Melee/SteelClubPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuOniKanabo"/>
+            <property name="TintColor" value="255,255,255"/>
             <property name="DropMeshfile" value="@:Other/Items/Melee/steel_club_droppedPrefab.prefab"/>
             <property name="Material" value="Mwood"/>
             <property name="Stacknumber" value="1"/>
@@ -2053,6 +2371,7 @@
 
         <!-- 般若の面装備: 頭部防具。近接攻撃+15%、威嚇効果 -->
         <item name="armorWafuuHannyaMask">
+            <property name="Extends" value="armorLightMaster"/>
             <property name="Tags" value="head,armor,armorHead,lightArmor,lightArmorDeg,armorLightSkill,wafuuArmor"/>
             <property name="HoldType" value="70"/>
             <property name="DisplayType" value="armorRogueHelmet"/>
@@ -2067,7 +2386,7 @@
             <property name="CustomIcon" value="armorWafuuHannyaMask"/>
             <property name="DescriptionKey" value="armorWafuuHannyaMask_desc"/>
             <property name="Group" value="Armor"/>
-            <property name="EquipSlot" value="Face"/>
+            <property name="EquipSlot" value="Head"/>
             <property name="UnlockedBy" value="perkWafuuSmithing"/>
             <effect_group name="WafuuHannyaMask">
                 <passive_effect name="ModSlots" operation="base_set" value="2,2,3,3,4,4" tier="1,2,3,4,5,6"/>
@@ -2082,6 +2401,11 @@
                 <triggered_effect trigger="onSelfEquipStart" action="AddBuff" buff="buffWafuuHannyaAura"/>
                 <triggered_effect trigger="onSelfEquipStop" action="RemoveBuff" buff="buffWafuuHannyaAura"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuYokai"/>
+            <property name="TransformName" value="head"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
         <!-- 水遁の巻物: 消費アイテム。水中呼吸 180 秒 -->
@@ -2089,7 +2413,7 @@
             <property name="Tags" value="medical"/>
             <property name="HoldType" value="31"/>
             <property name="DisplayType" value="foodWaterRaw"/>
-            <property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+            <property name="Meshfile" value="#@modfolder:Resources/WafuuProps.unity3d?WafuuHoldMakimono"/>
             <property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
             <property name="Material" value="Mwood"/>
             <property name="Stacknumber" value="10"/>
@@ -2113,6 +2437,7 @@
 
         <!-- 化かし衣: 胸部軽装鎧。騒音-30%、ステルスボーナス -->
         <item name="armorWafuuTanukiCloak">
+            <property name="Extends" value="armorLightMaster"/>
             <property name="Tags" value="chest,armor,armorChest,lightArmor,lightArmorDeg,armorLightSkill,wafuuArmor"/>
             <property name="HoldType" value="70"/>
             <property name="DisplayType" value="armorRogueOutfit"/>
@@ -2141,6 +2466,11 @@
                 <passive_effect name="NoiseMultiplier" operation="perc_add" value="-.30"/>
                 <passive_effect name="EntityDamage" operation="perc_add" value=".15" tags="perkNightStalker"/>
             </effect_group>
+        <property class="SDCS">
+            <property name="Prefab" value="#@modfolder:Resources/WafuuArmor.unity3d?WafuuYokai"/>
+            <property name="TransformName" value="body"/>
+            <property name="Excludes" value=""/>
+        </property>
         </item>
 
     </append>
